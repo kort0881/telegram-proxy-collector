@@ -378,6 +378,15 @@ def check_proxy_tcp(p: Tuple[str, str, int, Any], timeout: float) -> Optional[Di
     host = str(host).strip()
     if not host:
         return None
+    # Отсекаем хосты, на которых падает idna-кодирование в getaddrinfo
+    # (пустая метка, метка >63, недопустимые символы): UnicodeError не OSError.
+    _labels = host.rstrip('.').split('.')
+    if any(not lab or len(lab) > 63 for lab in _labels):
+        return None
+    try:
+        host.encode('idna')
+    except UnicodeError:
+        return None
 
     if typ == 'mtproto' and port in SUSPICIOUS_PORTS and _cache_key(p) not in MANUAL_KEYS:
         return None
@@ -424,7 +433,7 @@ def check_proxy_tcp(p: Tuple[str, str, int, Any], timeout: float) -> Optional[Di
             'link': link, 'ping': ping, 'region': region,
             'domain': domain_str, 'method': 'TCP_OK', 'probe_resistant': False,
         }
-    except (socket.timeout, socket.error, OSError, TypeError):
+    except (socket.timeout, socket.error, OSError, TypeError, ValueError):
         return None
 
 def deduplicate_and_sort(proxies: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
@@ -607,16 +616,28 @@ def run(args):
     valid = []
     checked = 0
     total = len(all_raw)
+    failed_probes = []
 
     with concurrent.futures.ThreadPoolExecutor(max_workers=args.workers) as ex:
         futures = {ex.submit(check_proxy_tcp, p, args.timeout): p for p in all_raw}
         for f in concurrent.futures.as_completed(futures):
-            res = f.result()
+            try:
+                res = f.result()
+            except Exception as e:  # один битый прокси не должен ронять весь прогон
+                res = None
+                failed_probes.append((futures[f], repr(e)))
             checked += 1
             if res:
                 valid.append(res)
             if checked % 500 == 0 or checked == total:
                 print(f'  [{checked}/{total}] {checked/total*100:.0f}% | найдено: {len(valid)}')
+
+    if failed_probes:
+        print(f'\n⚠️ Пропущено из-за ошибок проверки: {len(failed_probes)}')
+        for p, err in failed_probes[:10]:
+            print(f'   {p[0]} {p[1]}:{p[2]} — {err}')
+        if len(failed_probes) > 10:
+            print(f'   ... и ещё {len(failed_probes) - 10}')
 
     updated_seen = seen | {_cache_key(p) for p in all_raw}
     if args.seen_ttl > 0:
