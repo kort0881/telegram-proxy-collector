@@ -1,29 +1,27 @@
-# MTProto ASIA (26)
-# Updated: 2026-12-06 12:56:08.722023+00:00
+# MTProto ASIA (24)
+# Updated: 2026-12-06 21:39:39.437223+00:00
 
 tg://proxy?server=78.40.196.111&port=443&secret=eeNEgYdJvXrFGRMCIMJdCQ
-tg://proxy?server=94.183.173.23&port=8880&secret=dd1603010200010001fc030386e24c3add
+tg://proxy?server=78.40.197.122&port=443&secret=eeDDNEgYdJvXrFGRMCIMJQ
 tg://proxy?server=103.161.34.42&port=443&secret=dd79e7010200010007f0030386e24c3add
-tg://proxy?server=89.34.230.23&port=443&secret=ee71fe479cbecef04a10072a5c551ccee0666173746573742e6d796d6e622e6972
-tg://proxy?server=103.161.35.56&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
+tg://proxy?server=94.183.173.23&port=8880&secret=dd1603010200010001fc030386e24c3add
 tg://proxy?server=103.161.35.56&port=443&secret=dd79e7010200010007f0030386e24c3add
 tg://proxy?server=103.161.35.23&port=443&secret=dd79e7010200010007f0030386e24c3add
-tg://proxy?server=4x4.subaru-volga.com&port=443&secret=ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974616c
+tg://proxy?server=103.161.35.56&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
 tg://proxy?server=103.161.35.23&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
-tg://proxy?server=78.40.197.122&port=443&secret=eeDDNEgYdJvXrFGRMCIMJQ
-tg://proxy?server=barsik.subaru-volga.com&port=443&secret=ee04daa35f7150d1d16c43f270c26831086a61726b6f2e6d79726b612e6469676974616c
+tg://proxy?server=89.34.230.23&port=443&secret=ee71fe479cbecef04a10072a5c551ccee0666173746573742e6d796d6e622e6972
 tg://proxy?server=t3.myrka.digital&port=444&secret=ee8888777766665555444433332222111174332e6d79726b612e6469676974616c
 tg://proxy?server=lynette.myrka.digital&port=443&secret=ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974616c
+tg://proxy?server=barsik.subaru-volga.com&port=443&secret=ee04daa35f7150d1d16c43f270c26831086a61726b6f2e6d79726b612e6469676974616c
 tg://proxy?server=awd.subaru-volga.com&port=443&secret=ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974616c
-tg://proxy?server=parts.kemerovo.online&port=443&secret=ee1111222233334444555566667777888874342e6d79726b612e6469676974616c
 tg://proxy?server=154.36.144.181&port=443&secret=dd324a3ddbf7ab0169f193aeb9ca9ae671
-tg://proxy?server=5.223.72.237&port=443&secret=ddd77db43ee3721f0fcb40a4ff63b5cd27
-tg://proxy?server=207.148.71.230&port=443&secret=57fead292571e8c81dd4fdf3e9dfc33d
-tg://proxy?server=45.76.184.13&port=9443&secret=2adab36179e7a39026adf74034615248t
-tg://proxy?server=94.237.76.119&port=443&secret=dd00000000000000000000000000000000
 tg://proxy?server=143.110.179.199&port=443&secret=4f78efbe7db10d486caba4ea33862315
-tg://proxy?server=45.76.184.13&port=9443&secret=2adab36179e7a39026adf74034615248
-tg://proxy?server=shop.maheno.cn.com&port=443&secret=ee79e344818749bd7ac519130220c25d0973686f702e6d6168656e6f2e636e2e636f6d
 tg://proxy?server=103.240.197.251&port=443&secret=4cf2670beb1cb831f13cfba2ebbc56a3
 tg://proxy?server=103.106.191.211&port=31884&secret=ddf1848c5712ba670d06e99dd3fae9f11b
+tg://proxy?server=207.148.71.230&port=443&secret=57fead292571e8c81dd4fdf3e9dfc33d
+tg://proxy?server=45.76.184.13&port=9443&secret=2adab36179e7a39026adf74034615248t
+tg://proxy?server=5.223.72.237&port=443&secret=ddd77db43ee3721f0fcb40a4ff63b5cd27
+tg://proxy?server=45.76.184.13&port=9443&secret=2adab36179e7a39026adf74034615248
+tg://proxy?server=94.237.76.119&port=443&secret=dd00000000000000000000000000000000
 tg://proxy?server=feed.proxyvpn.ink&port=443&secret=eef9cbb3978cf95814666a7760fec37f90666565642e70726f787976706e2e696e6b
+tg://proxy?server=4x4.subaru-volga.com&port=443&secret=ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974616c
