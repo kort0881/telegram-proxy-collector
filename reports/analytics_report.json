@@ -1,40 +1,40 @@
 {
-  "timestamp": "2026-12-16T13:20:51.921135+00:00",
+  "timestamp": "2026-12-16T22:05:37.667550+00:00",
   "metrics": {
-    "total": 597,
-    "pings_count": 597,
+    "total": 598,
+    "pings_count": 598,
     "median_ping": 0.09,
-    "mean_ping": 0.089,
-    "stdev_ping": 0.034,
+    "mean_ping": 0.087,
+    "stdev_ping": 0.036,
     "good_thr": 0.09,
     "bad_thr": 0.225,
-    "good": 331,
-    "medium": 266,
+    "good": 341,
+    "medium": 257,
     "bad": 0,
     "regions": {
       "eu": 424,
-      "us": 128,
+      "us": 129,
       "ru": 37,
       "asia": 8
     },
     "types": {
-      "mtproto": 597
+      "mtproto": 598
     }
   },
   "recommendations": {
     "recommended_timeout_mt": 8,
     "recommended_max_ping": 1.5,
     "recommended_workers": 200,
-    "current_avg_ping": 0.089,
+    "current_avg_ping": 0.087,
     "current_median_ping": 0.09,
-    "current_stdev_ping": 0.034,
-    "total_proxies": 597,
+    "current_stdev_ping": 0.036,
+    "total_proxies": 598,
     "trend_median_ping": 0.0,
     "trend_direction": "stable"
   },
-  "anomalies_count": 29,
+  "anomalies_count": 30,
   "model": {
-    "cv_f1": 0.999,
+    "cv_f1": 0.9991,
     "report": {
       "0": {
         "precision": 1.0,
@@ -46,20 +46,20 @@
         "precision": 1.0,
         "recall": 1.0,
         "f1-score": 1.0,
-        "support": 530.0
+        "support": 531.0
       },
       "accuracy": 1.0,
       "macro avg": {
         "precision": 1.0,
         "recall": 1.0,
         "f1-score": 1.0,
-        "support": 597.0
+        "support": 598.0
       },
       "weighted avg": {
         "precision": 1.0,
         "recall": 1.0,
         "f1-score": 1.0,
-        "support": 597.0
+        "support": 598.0
       }
     },
     "threshold": 0.135
