@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-18T12:05:37.959122+00:00",
+  "timestamp": "2026-12-18T18:41:55.945733+00:00",
   "metrics": {
     "total": 609,
     "pings_count": 609,
@@ -8,8 +8,8 @@
     "stdev_ping": 0.035,
     "good_thr": 0.089,
     "bad_thr": 0.222,
-    "good": 311,
-    "medium": 298,
+    "good": 310,
+    "medium": 299,
     "bad": 0,
     "regions": {
       "eu": 431,
@@ -32,7 +32,7 @@
     "trend_median_ping": 0.0,
     "trend_direction": "stable"
   },
-  "anomalies_count": 30,
+  "anomalies_count": 31,
   "model": {
     "cv_f1": 0.9981,
     "report": {
