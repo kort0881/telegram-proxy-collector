@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-19T04:03:54.377752+00:00",
+  "timestamp": "2026-12-19T11:35:17.085044+00:00",
   "metrics": {
     "total": 611,
     "pings_count": 611,
     "median_ping": 0.089,
-    "mean_ping": 0.085,
+    "mean_ping": 0.086,
     "stdev_ping": 0.036,
     "good_thr": 0.089,
     "bad_thr": 0.222,
@@ -25,7 +25,7 @@
     "recommended_timeout_mt": 8,
     "recommended_max_ping": 1.5,
     "recommended_workers": 200,
-    "current_avg_ping": 0.085,
+    "current_avg_ping": 0.086,
     "current_median_ping": 0.089,
     "current_stdev_ping": 0.036,
     "total_proxies": 611,
