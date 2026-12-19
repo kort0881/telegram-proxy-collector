@@ -1,15 +1,15 @@
 {
-  "timestamp": "2026-12-18T23:24:54.999870+00:00",
+  "timestamp": "2026-12-19T04:03:54.377752+00:00",
   "metrics": {
     "total": 611,
     "pings_count": 611,
     "median_ping": 0.089,
-    "mean_ping": 0.086,
+    "mean_ping": 0.085,
     "stdev_ping": 0.036,
     "good_thr": 0.089,
     "bad_thr": 0.222,
-    "good": 312,
-    "medium": 299,
+    "good": 313,
+    "medium": 298,
     "bad": 0,
     "regions": {
       "eu": 433,
@@ -25,14 +25,14 @@
     "recommended_timeout_mt": 8,
     "recommended_max_ping": 1.5,
     "recommended_workers": 200,
-    "current_avg_ping": 0.086,
+    "current_avg_ping": 0.085,
     "current_median_ping": 0.089,
     "current_stdev_ping": 0.036,
     "total_proxies": 611,
     "trend_median_ping": 0.0,
     "trend_direction": "stable"
   },
-  "anomalies_count": 30,
+  "anomalies_count": 31,
   "model": {
     "cv_f1": 0.9981,
     "report": {
