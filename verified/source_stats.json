@@ -1,11 +1,11 @@
 {
-  "last_update": "2026-12-18T23:24:04.162949+00:00",
-  "unique_collected": 3542,
-  "checked": 3542,
-  "valid": 1432,
+  "last_update": "2026-12-19T04:02:58.206855+00:00",
+  "unique_collected": 3775,
+  "checked": 3775,
+  "valid": 1442,
   "manual_count": 10,
-  "sources_ok": 36,
-  "sources_failed": 20,
+  "sources_ok": 35,
+  "sources_failed": 21,
   "sources": {
     "https://raw.githubusercontent.com/kort0881/telegram-proxy-collector/main/proxy_ru.txt": {
       "stage": "mtproto",
@@ -30,16 +30,16 @@
     },
     "https://raw.githubusercontent.com/kort0881/telegram-proxy-collector/main/proxy_asia.txt": {
       "stage": "mtproto",
-      "mtproto": 34,
+      "mtproto": 35,
       "socks5": 0,
-      "total": 34,
+      "total": 35,
       "ok": true
     },
     "https://raw.githubusercontent.com/kort0881/telegram-proxy-collector/main/proxy_all_mtproto.txt": {
       "stage": "mtproto",
-      "mtproto": 334,
+      "mtproto": 335,
       "socks5": 0,
-      "total": 334,
+      "total": 335,
       "ok": true
     },
     "https://raw.githubusercontent.com/kort0881/telegram-proxy-collector/main/proxy_all.txt": {
@@ -58,9 +58,9 @@
     },
     "https://raw.githubusercontent.com/Grim1313/mtproto-for-telegram/refs/heads/master/all_proxies.txt": {
       "stage": "mtproto",
-      "mtproto": 332,
+      "mtproto": 314,
       "socks5": 0,
-      "total": 332,
+      "total": 314,
       "ok": true
     },
     "https://raw.githubusercontent.com/ALIILAPRO/MTProtoProxy/main/mtproto.txt": {
@@ -198,9 +198,9 @@
     },
     "https://raw.githubusercontent.com/Surfboardv2ray/TGProto/refs/heads/main/proxies.txt": {
       "stage": "mtproto",
-      "mtproto": 391,
+      "mtproto": 387,
       "socks5": 0,
-      "total": 391,
+      "total": 387,
       "ok": true
     },
     "https://raw.githubusercontent.com/iwh3n/tg-proxy/refs/heads/main/proxys/All_Proxys.txt": {
@@ -212,16 +212,16 @@
     },
     "https://raw.githubusercontent.com/kubiknubika/my-tg-proxies/refs/heads/main/data/proxies.json": {
       "stage": "mtproto",
-      "mtproto": 275,
+      "mtproto": 256,
       "socks5": 0,
-      "total": 275,
+      "total": 256,
       "ok": true
     },
     "https://raw.githubusercontent.com/shablin/mtproto-proxy/refs/heads/main/data/valid_proxy.json": {
       "stage": "mtproto",
-      "mtproto": 391,
+      "mtproto": 388,
       "socks5": 0,
-      "total": 391,
+      "total": 388,
       "ok": true
     },
     "https://raw.githubusercontent.com/helptmoop/Free-Telegram-Proxies/refs/heads/main/global-iran-russia-proxies.txt": {
@@ -240,9 +240,9 @@
     },
     "https://raw.githubusercontent.com/Argh94/Proxy-List/refs/heads/main/MTProto.txt": {
       "stage": "mtproto",
-      "mtproto": 364,
+      "mtproto": 367,
       "socks5": 0,
-      "total": 364,
+      "total": 367,
       "ok": true
     },
     "https://raw.githubusercontent.com/McDaived/ProxyDaiv/refs/heads/main/public/proxies.json": {
@@ -296,9 +296,9 @@
     },
     "https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/refs/heads/main/protocols/mtproto.txt": {
       "stage": "mtproto",
-      "mtproto": 424,
+      "mtproto": 719,
       "socks5": 0,
-      "total": 424,
+      "total": 719,
       "ok": true
     },
     "https://moonlunavpn.com/proxies.txt": {
@@ -369,7 +369,7 @@
       "mtproto": 0,
       "socks5": 0,
       "total": 0,
-      "ok": true
+      "ok": false
     },
     "https://gist.githubusercontent.com/December000/fd23d2530ffc29264297a5e687a79ecd/raw/all.yaml": {
       "stage": "socks5",
@@ -395,8 +395,8 @@
     "https://raw.githubusercontent.com/ProxyScrape/free-proxy-list/refs/heads/main/proxies/all/data.txt": {
       "stage": "socks5",
       "mtproto": 0,
-      "socks5": 630,
-      "total": 630,
+      "socks5": 723,
+      "total": 723,
       "ok": true
     }
   }
