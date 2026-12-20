@@ -1,5 +1,7 @@
 # Python
 __pycache__/
+.venv/
+venv/
 *.py[cod]
 *$py.class
 *.so
@@ -20,6 +22,7 @@ data/*.mmdb
 !data/analytics_report.json
 reports/*.json
 !reports/analytics_report.json
+reports/*.log
 
 # IDE
 .vscode/
@@ -41,11 +44,6 @@ verified/
 !proxy_all.txt
 !socks5.txt
 
-# Configs
-config.yml
-domains.txt
-whitelist_sni.txt
-tcp16.json
 
 # Requirements & project files - явные исключения
 !*.py

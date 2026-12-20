@@ -117,7 +117,7 @@ jobs:
           git config user.name "Proxy Bot"
           git config user.email "bot@github.com"
 
-          git add -f verified/ 2>/dev/null || true
+          git add -f -- verified/ ':!verified/seen.json' 2>/dev/null || true
           git add -f data/proxy_history.json 2>/dev/null || true
 
           for f in proxy_ru.txt proxy_eu.txt proxy_us.txt proxy_asia.txt \

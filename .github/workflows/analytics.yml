@@ -63,7 +63,7 @@ jobs:
           git config user.email "bot@github.com"
 
           # добавляем только то, что реально нужно
-          git add data/ reports/ README.md 2>/dev/null || true
+          git add data/ reports/analytics_report.json README.md 2>/dev/null || true
           [ -d models ] && git add models/ || true
 
           if git diff --staged --quiet; then

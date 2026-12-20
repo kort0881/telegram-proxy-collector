@@ -1,0 +1,35 @@
+# Удалённые источники прокси (аудит 2026-12-20)
+# Формат: <URL> — <причина> (проверено 2026-12-20)
+
+# --- mtpro.xyz: API отдаёт 403 Cloudflare с IP раннеров GitHub и из WSL ---
+https://mtpro.xyz/api/?type=mtproto
+https://mtpro.xyz/api/?type=mtproto-ru
+# (HTML-страницы /mtproto, /mtproto-ru, /socks5, /webproxy отдают 200, но ссылок tg://proxy в разметке нет — грузятся скриптом)
+
+# --- Репозитории удалены (GitHub API 404) ---
+https://raw.githubusercontent.com/V2RAYCONFIGSPOOL/TELEGRAM_PROXY_SUB/refs/heads/main/telegram_proxy_no1.txt
+https://raw.githubusercontent.com/V2RAYCONFIGSPOOL/TELEGRAM_PROXY_SUB/refs/heads/main/telegram_proxy_no2.txt
+https://raw.githubusercontent.com/V2RAYCONFIGSPOOL/TELEGRAM_PROXY_SUB/refs/heads/main/telegram_proxy_no3.txt
+https://raw.githubusercontent.com/V2RAYCONFIGSPOOL/TELEGRAM_PROXY_SUB/refs/heads/main/telegram_proxy_no4.txt
+https://raw.githubusercontent.com/V2RAYCONFIGSPOOL/TELEGRAM_PROXY_SUB/refs/heads/main/telegram_proxy_no5.txt
+https://raw.githubusercontent.com/V2RAYCONFIGSPOOL/TELEGRAM_PROXY_SUB/refs/heads/main/telegram_proxy_no6.txt
+https://raw.githubusercontent.com/V2RAYCONFIGSPOOL/TELEGRAM_PROXY_SUB/refs/heads/main/telegram_proxy_no7.txt
+https://raw.githubusercontent.com/V2RAYCONFIGSPOOL/TELEGRAM_PROXY_SUB/refs/heads/main/telegram_proxy_no8.txt
+https://raw.githubusercontent.com/V2RAYCONFIGSPOOL/TELEGRAM_PROXY_SUB/refs/heads/main/telegram_proxy_no9.txt
+https://raw.githubusercontent.com/V2RAYCONFIGSPOOL/TELEGRAM_PROXY_SUB/refs/heads/main/telegram_proxy_no10.txt
+https://raw.githubusercontent.com/iwh3n/tg-proxy/refs/heads/main/proxys/All_Proxys.txt
+https://raw.githubusercontent.com/klondike0x/mtp4tg-proxies/refs/heads/main/all_proxies.txt
+
+# --- Путь сменился (404), в репозитории больше нет списков прокси ---
+https://raw.githubusercontent.com/hookzof/socks5_list/master/tg/mtproto.txt
+# (там теперь только tg/mtproto.json — это одна строка-ссылка на mtpro.xyz/mtproto, не список)
+https://raw.githubusercontent.com/Freedom-Guard/Proxy/main/proxies/mtproto.txt
+# (в репозитории остался только script/proxy-worker.js)
+https://raw.githubusercontent.com/fyvri/fresh-proxy-list/archive/storage/classic/socks5.txt
+# (репозиторий переехал на Go-структуру, classic/archive путей нет)
+
+# --- URL указывает на исходники сервера, а не на списки прокси (ошибка с самого начала) ---
+https://raw.githubusercontent.com/securemanager/MTPROTO/main/proxies.txt
+https://raw.githubusercontent.com/seriyps/mtproto_proxy/master/proxies.txt
+https://raw.githubusercontent.com/MTProto/MTProtoProxy/master/proxies/mtproto.txt
+https://raw.githubusercontent.com/mtProtoProxy/MTProxy-official/master/proxies.txt
