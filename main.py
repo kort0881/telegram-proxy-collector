@@ -96,6 +96,8 @@ MANUAL_PROXIES = [
     "tg://proxy?server=proxy-c.normone.cc&port=10443&secret=ee248678d3439f2b14508773c98c3b46787777772e6d6963726f736f66742e636f6d",
     # из issue #66 (apteka81, 22.11.2026)
     "tg://proxy?server=mt-sw.alex-photo-notes.pl&port=443&secret=ee7e6b2fd41ef1ea857afe29d6b303c5f17777772e676f6f676c652e636f6d",
+    # из issue #67 (marnelle1, 19.12.2026)
+    "tg://proxy?server=edge.turboass.live&port=443&secret=ee51116f4018a2b3dfc9bda286c52afe9f656467652e747572626f6173732e6c697665",
 ]
 
 # ---------- Источники ----------
@@ -150,6 +152,8 @@ SOURCES = [
     "https://moonlunavpn.com/proxies.json",
     "https://tgmtproxy.github.io/mtproxy/proxies.txt",
     "https://tgmtproxy.github.io/mtproxy/proxies.json",
+    # из issue #68 (Quki, 20.12.2026): живой список проверенных прокси (tg1/tg3/tg4/tatu)
+    "https://board-02.quki-hub.com:8443/proxy/list.txt",
 ]
 
 SOCKS_SOURCES = [
