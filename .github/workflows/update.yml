@@ -57,17 +57,29 @@ jobs:
 
       - name: Copy files to root
         run: |
-          cp verified/proxy_ru_verified.txt   proxy_ru.txt
-          cp verified/proxy_eu_verified.txt   proxy_eu.txt
-          cp verified/proxy_us_verified.txt   proxy_us.txt   2>/dev/null || echo "US file not found"
-          cp verified/proxy_asia_verified.txt proxy_asia.txt 2>/dev/null || echo "ASIA file not found"
-          cp verified/socks5_proxies.txt      socks5.txt
+          copy_if_nonempty() {  # $1=источник $2=цель; пустой/отсутствующий источник не затирает цель
+            if [ -f "$1" ] && grep -q '^tg://' "$1" 2>/dev/null; then
+              cp "$1" "$2"
+              echo "$2 обновлён"
+            else
+              echo "$2: валидных прокси нет — оставляем предыдущий файл"
+            fi
+          }
+          copy_if_nonempty verified/proxy_ru_verified.txt   proxy_ru.txt
+          copy_if_nonempty verified/proxy_eu_verified.txt   proxy_eu.txt
+          copy_if_nonempty verified/proxy_us_verified.txt   proxy_us.txt
+          copy_if_nonempty verified/proxy_asia_verified.txt proxy_asia.txt
+          copy_if_nonempty verified/socks5_proxies.txt      socks5.txt
 
           UTC=$(date -u +%Y-%m-%dT%H:%M:%S+00:00)
           build_all() {   # $1=выходной файл, $2=подпись, далее входные файлы
             out="$1"; label="$2"; shift 2
             grep -h '^tg://' "$@" 2>/dev/null | awk '!seen[$0]++' > /tmp/all_links.txt || true
             cnt=$(wc -l < /tmp/all_links.txt | tr -d ' ')
+            if [ "$cnt" -eq 0 ]; then
+              echo "$out: валидных прокси нет — оставляем предыдущий файл"
+              return 0
+            fi
             { echo "# $label ($cnt)"; echo "# Updated: $UTC"; echo; cat /tmp/all_links.txt; } > "$out"
             echo "$out: $cnt ссылок"
           }

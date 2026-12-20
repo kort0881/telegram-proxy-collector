@@ -643,14 +643,18 @@ def run(args):
     }
 
     for filename, (data, header) in files_data.items():
+        if not data:
+            print(f'⚠️ {filename}: валидных прокси нет — оставляем предыдущий файл')
+            continue
         with open(f'{args.output_dir}/{filename}', 'w', encoding='utf-8') as f:
             f.write(header + '\n'.join(x['link'] for x in data))
 
-    with open(f'{args.output_dir}/proxy_all_verified.json', 'w', encoding='utf-8') as f:
-        json.dump(valid[:top], f, indent=2, ensure_ascii=False)
+    if valid[:top]:
+        with open(f'{args.output_dir}/proxy_all_verified.json', 'w', encoding='utf-8') as f:
+            json.dump(valid[:top], f, indent=2, ensure_ascii=False)
 
-    with open(f'{args.output_dir}/proxies.json', 'w', encoding='utf-8') as f:
-        json.dump(valid[:top], f, indent=2, ensure_ascii=False)
+        with open(f'{args.output_dir}/proxies.json', 'w', encoding='utf-8') as f:
+            json.dump(valid[:top], f, indent=2, ensure_ascii=False)
 
     stats = {
         "timestamp": utc.isoformat(),
@@ -688,10 +692,13 @@ def run(args):
         f.write(f"Manual proxies: {len(MANUAL_PROXIES)}\n")
 
     domain_proxies = [p for p in all_proxies if p.get('domain')]
-    with open(f'{args.output_dir}/proxy_domain_verified.txt', 'w', encoding='utf-8') as f:
-        f.write(f"# Proxies with domain ({len(domain_proxies)})\n# Updated: {utc}\n\n")
-        for p in domain_proxies:
-            f.write(f"{p['link']} # domain: {p['domain']}\n")
+    if domain_proxies:
+        with open(f'{args.output_dir}/proxy_domain_verified.txt', 'w', encoding='utf-8') as f:
+            f.write(f"# Proxies with domain ({len(domain_proxies)})\n# Updated: {utc}\n\n")
+            for p in domain_proxies:
+                f.write(f"{p['link']} # domain: {p['domain']}\n")
+    else:
+        print('⚠️ proxy_domain_verified.txt: валидных прокси с доменом нет — оставляем предыдущий файл')
 
     elapsed = round(time.time() - start_time, 1)
     print('=' * 48)

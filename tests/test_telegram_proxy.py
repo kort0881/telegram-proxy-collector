@@ -157,6 +157,34 @@ def test_seen_cache_requires_telegram_verification_method():
         assert main.load_seen(str(path)) == set()
 
 
+def test_run_rewrites_only_non_empty_categories():
+    key_hex = KEY.hex()
+    ru_secret = 'ee' + key_hex + b'yandex.ru'.hex()
+    links = [
+        f'tg://proxy?server=ru.example&port=443&secret={ru_secret}',
+        f'tg://proxy?server=eu.example&port=443&secret={key_hex}',
+    ]
+    with TemporaryDirectory() as tmp:
+        output = Path(tmp) / 'verified'
+        args = Namespace(geoip=None, output_dir=str(output), manual=None, seen_file=None,
+                         seen_ttl=0, max_check=0, dry_run=False, workers=1, timeout=2, top=0)
+        with patch.multiple(main, SOURCES=[], SOCKS_SOURCES=[], MANUAL_PROXIES=links,
+                            HISTORY_FILE=str(Path(tmp) / 'history.json')), patch('main.socket.create_connection'):
+            with patch('main.check_telegram_proxy', return_value=True):
+                main.run(args)
+            eu_before = (output / 'proxy_eu_verified.txt').read_text()
+            ru_before = (output / 'proxy_ru_verified.txt').read_text()
+            assert ru_before.count('tg://') == 1
+            assert eu_before.count('tg://') == 1
+
+            with patch('main.check_telegram_proxy', side_effect=lambda host, *a, **kw: host == 'ru.example'):
+                main.run(args)
+
+            assert (output / 'proxy_eu_verified.txt').read_text() == eu_before
+            assert (output / 'proxy_ru_verified.txt').read_text() != ru_before
+            assert (output / 'proxy_ru_verified.txt').read_text().count('tg://') == 1
+
+
 def test_run_keeps_previous_list_when_no_proxy_passes():
     hosts = ('good.example', 'bad.example')
     links = [f'tg://proxy?server={host}&port=443&secret={KEY.hex()}' for host in hosts]
