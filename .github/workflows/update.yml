@@ -20,12 +20,12 @@ jobs:
 
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           fetch-depth: 0
 
       - name: Setup Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
         with:
           python-version: '3.12'
           cache: 'pip'
@@ -84,7 +84,7 @@ jobs:
           EU=$(grep -c '^tg://' proxy_eu.txt 2>/dev/null || true)
           US=$(grep -c '^tg://' proxy_us.txt 2>/dev/null || true)
           ASIA=$(grep -c '^tg://' proxy_asia.txt 2>/dev/null || true)
-          SOCKS=$(grep -c '^tg://' socks5.txt 2>/dev/null || true)
+          SOCKS=$(grep -c '^tg://socks' socks5.txt 2>/dev/null || true)
 
           RU=${RU:-0}; EU=${EU:-0}; US=${US:-0}; ASIA=${ASIA:-0}; SOCKS=${SOCKS:-0}
           TOTAL=$((RU+EU+US+ASIA))
@@ -114,6 +114,7 @@ jobs:
       - name: Commit & Push
         id: commit
         run: |
+          set -euo pipefail
           git config user.name "Proxy Bot"
           git config user.email "bot@github.com"
 
@@ -133,7 +134,20 @@ jobs:
 
           git commit -m "🔥 Update proxies $(date -u +'%Y-%m-%d %H:%M UTC')"
 
-          git pull --rebase --autostash origin main || true
-          git push origin main
+          pushed=false
+          for attempt in 1 2 3; do
+            if git pull --rebase --autostash origin main && git push origin main; then
+              pushed=true
+              break
+            fi
+            git rebase --abort 2>/dev/null || true
+            echo "⚠️ Попытка push $attempt не удалась, повтор через 15с"
+            sleep 15
+          done
+
+          if [ "$pushed" != true ]; then
+            echo "❌ Не удалось запушить изменения после 3 попыток" >&2
+            exit 1
+          fi
 
           echo "changes_detected=true" >> "$GITHUB_OUTPUT"

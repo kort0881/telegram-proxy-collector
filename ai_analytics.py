@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
-# -*- coding: utf-8 -*-
 # AI Analytics — работает с Groq (бесплатно) через OpenAI-совместимый API
 
-import os
 import json
+import os
 import re
-from datetime import datetime, timezone
-from pathlib import Path
 from collections import Counter
-from openai import OpenAI   # <--- заменили requests
+from datetime import UTC, datetime
+from pathlib import Path
+
+from openai import OpenAI  # <--- заменили requests
 
 DATA_DIR = Path("data")
 VERIFIED_DIR = Path("verified")
@@ -19,13 +19,13 @@ SOURCE_STATS_FILE = VERIFIED_DIR / "source_stats.json"
 def load_history():
     if not HISTORY_FILE.exists():
         return []
-    with open(HISTORY_FILE, 'r', encoding='utf-8') as f:
+    with open(HISTORY_FILE, encoding='utf-8') as f:
         return json.load(f)
 
 def load_source_stats():
     if not SOURCE_STATS_FILE.exists():
         return {}
-    with open(SOURCE_STATS_FILE, 'r', encoding='utf-8') as f:
+    with open(SOURCE_STATS_FILE, encoding='utf-8') as f:
         return json.load(f)
 
 def _compute_stats(history):
@@ -113,32 +113,32 @@ def generate_local_report(history, stats):
     regions, types = m['regions'], m['types']
 
     lines = []
-    lines.append(f"**📊 Текущее состояние списков**")
+    lines.append("**📊 Текущее состояние списков**")
     lines.append(f"- Всего прокси в истории: **{total}**")
     lines.append(f"- 🟢 Хорошие (пинг < 1.5с): **{good}**")
     lines.append(f"- 🟡 Средние (1.5–5с): **{medium}**")
     lines.append(f"- 🔴 Плохие (>5с): **{bad}**")
-    
+
     if regions:
-        lines.append(f"\n**🌍 Регионы:**")
+        lines.append("\n**🌍 Регионы:**")
         for reg, count in regions.most_common():
             lines.append(f"- {reg}: {count}")
-    
+
     if types:
-        lines.append(f"\n**📦 Типы:**")
+        lines.append("\n**📦 Типы:**")
         for t, count in types.most_common():
             lines.append(f"- {t}: {count}")
-    
-    lines.append(f"\n**💡 Рекомендации:**")
+
+    lines.append("\n**💡 Рекомендации:**")
     if good > 0:
         best_region = regions.most_common(1)[0][0] if regions else 'RU'
         lines.append(f"- Используйте прокси из региона **{best_region}** — они показывают лучший пинг.")
     else:
         lines.append("- Рекомендуется проверить источники — хороших прокси пока нет.")
-    
+
     if bad > total * 0.5:
         lines.append("- ⚠️ Обнаружено много плохих прокси — возможно, источники устарели.")
-    
+
     if medium > 0:
         lines.append("- Средние прокси можно использовать как запасной вариант.")
 
@@ -149,12 +149,12 @@ def update_readme_with_report(report_text):
         print("⚠️ README.md не найден")
         return
 
-    with open(README_FILE, 'r', encoding='utf-8') as f:
+    with open(README_FILE, encoding='utf-8') as f:
         content = f.read()
 
     start_marker = "<!-- AI_ANALYTICS_START -->"
     end_marker = "<!-- AI_ANALYTICS_END -->"
-    full_report = f"*Отчёт сгенерирован {datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M UTC')}*\n\n{report_text}"
+    full_report = f"*Отчёт сгенерирован {datetime.now(UTC).strftime('%Y-%m-%d %H:%M UTC')}*\n\n{report_text}"
 
     if start_marker not in content or end_marker not in content:
         content += f"\n\n## 📊 AI-аналитика (автоматическая)\n\n{start_marker}\n{full_report}\n{end_marker}"
@@ -171,7 +171,7 @@ def update_readme_with_report(report_text):
 def main():
     # Секрет TELEGRAMPROXYCOLLECTOR — это Groq API ключ (gsk_...)
     api_key = os.environ.get("TELEGRAMPROXYCOLLECTOR")
-    
+
     print("🧠 Запуск AI-аналитики...")
     history = load_history()
     stats = load_source_stats()

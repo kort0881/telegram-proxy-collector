@@ -18,11 +18,11 @@ jobs:
   audit:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           fetch-depth: 0
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
         with:
           python-version: "3.12"
 
@@ -49,10 +49,10 @@ jobs:
             echo "Python-файлов нет, шаг пропущен"
           fi
 
-      - name: Линтер (ruff, отчёт)
+      - name: Линтер (ruff)
         run: |
           if find . -name '*.py' -not -path './.git/*' | grep -q .; then
-            ruff check . --exit-zero --output-format=concise | tail -40 || true
+            ruff check . --output-format=concise
           fi
 
       - name: Тесты (если есть)
@@ -63,13 +63,16 @@ jobs:
             echo "Каталога tests нет, шаг пропущен"
           fi
 
-      - name: Поиск секретов (gitleaks, отчёт)
+      - name: Поиск секретов (gitleaks)
         run: |
           curl -sSL https://github.com/gitleaks/gitleaks/releases/download/v8.28.0/gitleaks_8.28.0_linux_x64.tar.gz | tar -xz gitleaks
-          ./gitleaks detect --source . --config .gitleaks.toml --redact --no-banner --report-format json --report-path /tmp/leaks.json --exit-code 0 || true
+          set +e
+          ./gitleaks detect --source . --config .gitleaks.toml --redact --no-banner --report-format json --report-path /tmp/leaks.json
+          rc=$?
           python -c "import json,os;d=json.load(open('/tmp/leaks.json')) if os.path.exists('/tmp/leaks.json') else [];print('Потенциальных секретов:',len(d));[print('-',x.get('File'),x.get('RuleID'),x.get('StartLine')) for x in d[:25]]" | tee -a "$GITHUB_STEP_SUMMARY"
+          exit $rc
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         if: always()
         with:
           name: gitleaks-report

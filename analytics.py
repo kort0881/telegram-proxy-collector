@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-# -*- coding: utf-8 -*-
 # AI Analytics v2.0 — полная аналитика прокси
 # - Читает и списки, и словари
 # - Двухклассовая модель (good/bad) с кросс-валидацией
@@ -8,19 +7,18 @@
 # - Динамические пороги по медиане
 # - Рекомендации по таймауту/воркерам/max_ping
 
-import os
 import json
-import re
+import os
 import statistics
-from datetime import datetime, timezone
+from collections import Counter
+from datetime import UTC, datetime
 from pathlib import Path
-from collections import Counter, defaultdict
 
 try:
     import numpy as np
-    from sklearn.ensemble import RandomForestClassifier, IsolationForest
-    from sklearn.model_selection import cross_val_score, StratifiedKFold
-    from sklearn.metrics import classification_report, confusion_matrix
+    from sklearn.ensemble import IsolationForest, RandomForestClassifier
+    from sklearn.metrics import classification_report
+    from sklearn.model_selection import StratifiedKFold, cross_val_score
     SKLEARN_OK = True
 except ImportError:
     SKLEARN_OK = False
@@ -40,7 +38,7 @@ REPORTS_DIR.mkdir(exist_ok=True)
 
 # ------------------ ЛОГИРОВАНИЕ ------------------
 def log(msg: str):
-    ts = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S")
+    ts = datetime.now(UTC).strftime("%Y-%m-%d %H:%M:%S")
     line = f"[{ts}] {msg}"
     print(line)
     try:
@@ -73,7 +71,7 @@ def collect_history_from_verified():
 
     for f in sorted(VERIFIED_DIR.glob("*.json")):
         try:
-            with open(f, "r", encoding="utf-8") as fh:
+            with open(f, encoding="utf-8") as fh:
                 data = json.load(fh)
             items = _extract_proxy_list(data)
             if items:
@@ -91,7 +89,7 @@ def load_history():
     """Приоритет — накопленная история, fallback — verified/."""
     if HISTORY_FILE.exists():
         try:
-            with open(HISTORY_FILE, "r", encoding="utf-8") as f:
+            with open(HISTORY_FILE, encoding="utf-8") as f:
                 data = json.load(f)
             items = _extract_proxy_list(data)
             if items:
@@ -114,7 +112,7 @@ def load_history():
 def load_prev_report():
     if PREV_REPORT_FILE.exists():
         try:
-            with open(PREV_REPORT_FILE, "r", encoding="utf-8") as f:
+            with open(PREV_REPORT_FILE, encoding="utf-8") as f:
                 return json.load(f)
         except Exception:
             return {}
@@ -291,7 +289,7 @@ def make_recommendations(metrics, prev_report):
 # ------------------ ОТЧЁТ ------------------
 def save_report(metrics, rec, anomalies, model_info):
     report = {
-        "timestamp": datetime.now(timezone.utc).isoformat(),
+        "timestamp": datetime.now(UTC).isoformat(),
         "metrics": metrics,
         "recommendations": rec,
         "anomalies_count": len(anomalies),
