@@ -17,3 +17,11 @@ paths = [
     '''^domains\.txt$''',
     '''^ping_history\.json$''',
 ]
+
+# tg://proxy?server=...&port=...&secret=... — публичные MTProto-секреты
+# прокси, которые репозиторий и собирает. Не ключи: generic-api-key
+# цепляется за слово secret= в ссылке.
+regexTarget = "line"
+regexes = [
+    '''tg://proxy\?[^\s"']*secret=[0-9a-fA-F]+''',
+]
