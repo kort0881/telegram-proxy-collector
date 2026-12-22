@@ -23,5 +23,5 @@ paths = [
 # цепляется за слово secret= в ссылке.
 regexTarget = "line"
 regexes = [
-    '''tg://proxy\?[^\s"']*secret=[0-9a-fA-F]+''',
+    '''(tg://proxy\?|https://t\.me/proxy\?)[^\s"']*secret=[0-9a-fA-F]+''',
 ]
