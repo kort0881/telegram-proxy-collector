@@ -1,11 +1,12 @@
-# MTProto ASIA (8)
-# Updated: 2026-12-22 05:43:52.943910+00:00
+# MTProto ASIA (9)
+# Updated: 2026-12-22 13:34:07.998652+00:00
 
-tg://proxy?server=194.120.230.106&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
-tg://proxy?server=194.120.230.26&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
-tg://proxy?server=barsik.subaru-volga.com&port=443&secret=ee04daa35f7150d1d16c43f270c26831086a61726b6f2e6d79726b612e6469676974616c
-tg://proxy?server=103.242.2.210&port=5071&secret=a5bd2c9d402e9ea748ee49c112d6080a
+tg://proxy?server=194.120.230.120&port=443&secret=dd79e7010200010007f0030386e24c3add
+tg://proxy?server=194.120.230.37&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
+tg://proxy?server=103.161.35.56&port=443&secret=dd79e7010200010007f0030386e24c3add
+tg://proxy?server=t3.myrka.digital&port=444&secret=ee8888777766665555444433332222111174332e6d79726b612e6469676974616c
 tg://proxy?server=103.240.197.251&port=443&secret=4cf2670beb1cb831f13cfba2ebbc56a3
 tg://proxy?server=176.98.181.232&port=444&secret=bbadf65cfea24fd89cdb7a158f04be41
+tg://proxy?server=103.242.2.210&port=5071&secret=a5bd2c9d402e9ea748ee49c112d6080a
 tg://proxy?server=207.148.71.230&port=443&secret=57fead292571e8c81dd4fdf3e9dfc33d
 tg://proxy?server=45.76.184.13&port=9443&secret=2adab36179e7a39026adf74034615248
