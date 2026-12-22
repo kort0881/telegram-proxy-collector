@@ -100,6 +100,11 @@ MANUAL_PROXIES = [
     "tg://proxy?server=mt-sw.alex-photo-notes.pl&port=443&secret=ee7e6b2fd41ef1ea857afe29d6b303c5f17777772e676f6f676c652e636f6d",
     # из issue #67 (marnelle1, 19.12.2026)
     "tg://proxy?server=edge.turboass.live&port=443&secret=ee51116f4018a2b3dfc9bda286c52afe9f656467652e747572626f6173732e6c697665",
+    # проверенный MTProto (Fake TLS, 443, спонсорский канал).
+    # ВАЖНО: оставлять именно доменное имя n90a4f7.lumenpost.top — НЕ резолвить в IP
+    # (IP за доменом динамически меняется). Парсер/валидатор host не перезаписывает:
+    # socket.create_connection/GeoIP резолвят лишь на время проверки, в выдачу идёт host.
+    "https://t.me/proxy?server=n90a4f7.lumenpost.top&port=443&secret=eebee721a8b49c66321800adc7a7a364926d2e6c756d656e706f73742e746f70",
 ]
 
 # ---------- Источники ----------
