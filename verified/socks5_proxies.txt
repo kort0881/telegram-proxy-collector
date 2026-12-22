@@ -1,19 +1,30 @@
-# SOCKS5 (16)
-# Updated: 2026-12-22 13:34:07.998652+00:00
+# SOCKS5 (27)
+# Updated: 2026-12-22 20:14:24.246943+00:00
 
-tg://socks?server=149.248.18.106&port=1081
-tg://socks?server=148.230.167.199&port=1080
-tg://socks?server=157.90.113.23&port=9052
-tg://socks?server=80.68.183.166&port=1080
+tg://socks?server=172.252.125.10&port=80
+tg://socks?server=45.61.188.134&port=44499
+tg://socks?server=43.135.145.201&port=10808
+tg://socks?server=45.76.42.37&port=50000
+tg://socks?server=166.108.136.193&port=1080
+tg://socks?server=47.245.165.201&port=1080
+tg://socks?server=176.9.107.170&port=1083
 tg://socks?server=46.160.90.7&port=1080
-tg://socks?server=43.153.182.11&port=7777
-tg://socks?server=101.36.104.46&port=10808
 tg://socks?server=183.106.215.208&port=1080
+tg://socks?server=109.100.133.66&port=1080
+tg://socks?server=114.34.205.21&port=1080
 tg://socks?server=8.217.103.13&port=31406
-tg://socks?server=183.81.76.239&port=1080
-tg://socks?server=171.253.93.203&port=1040
-tg://socks?server=119.46.180.250&port=1080
+tg://socks?server=111.119.162.248&port=10905
 tg://socks?server=82.207.9.122&port=1080
-tg://socks?server=176.102.192.211&port=1080
-tg://socks?server=111.118.152.207&port=1080
-tg://socks?server=171.253.93.203&port=1080
+tg://socks?server=187.251.238.198&port=1080
+tg://socks?server=111.119.162.248&port=10946
+tg://socks?server=43.160.245.155&port=8080
+tg://socks?server=175.100.74.26&port=1080
+tg://socks?server=103.148.44.169&port=1080
+tg://socks?server=202.6.193.21&port=1080
+tg://socks?server=104.36.66.80&port=40000
+tg://socks?server=103.124.174.101&port=1080
+tg://socks?server=123.253.0.66&port=1080
+tg://socks?server=223.25.109.163&port=8199
+tg://socks?server=115.127.69.169&port=12332
+tg://socks?server=124.41.224.36&port=1080
+tg://socks?server=124.41.252.82&port=1080
