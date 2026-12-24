@@ -1,38 +1,38 @@
 {
-  "timestamp": "2026-12-24T05:03:14.911508+00:00",
+  "timestamp": "2026-12-24T13:21:00.771856+00:00",
   "metrics": {
-    "total": 968,
-    "pings_count": 968,
-    "median_ping": 0.1,
-    "mean_ping": 0.101,
-    "stdev_ping": 0.04,
-    "good_thr": 0.1,
-    "bad_thr": 0.249,
-    "good": 484,
-    "medium": 484,
+    "total": 980,
+    "pings_count": 980,
+    "median_ping": 0.097,
+    "mean_ping": 0.098,
+    "stdev_ping": 0.038,
+    "good_thr": 0.097,
+    "bad_thr": 0.242,
+    "good": 497,
+    "medium": 483,
     "bad": 0,
     "regions": {
-      "eu": 718,
+      "eu": 730,
       "us": 163,
       "ru": 64,
       "asia": 23
     },
     "types": {
-      "mtproto": 968
+      "mtproto": 980
     }
   },
   "recommendations": {
     "recommended_timeout_mt": 8,
     "recommended_max_ping": 1.5,
     "recommended_workers": 300,
-    "current_avg_ping": 0.101,
-    "current_median_ping": 0.1,
-    "current_stdev_ping": 0.04,
-    "total_proxies": 968,
-    "trend_median_ping": 0.003,
+    "current_avg_ping": 0.098,
+    "current_median_ping": 0.097,
+    "current_stdev_ping": 0.038,
+    "total_proxies": 980,
+    "trend_median_ping": -0.003,
     "trend_direction": "stable"
   },
-  "anomalies_count": 49,
+  "anomalies_count": 48,
   "model": {
     "cv_f1": 1.0,
     "report": {
@@ -40,28 +40,28 @@
         "precision": 1.0,
         "recall": 1.0,
         "f1-score": 1.0,
-        "support": 132.0
+        "support": 123.0
       },
       "1": {
         "precision": 1.0,
         "recall": 1.0,
         "f1-score": 1.0,
-        "support": 836.0
+        "support": 857.0
       },
       "accuracy": 1.0,
       "macro avg": {
         "precision": 1.0,
         "recall": 1.0,
         "f1-score": 1.0,
-        "support": 968.0
+        "support": 980.0
       },
       "weighted avg": {
         "precision": 1.0,
         "recall": 1.0,
         "f1-score": 1.0,
-        "support": 968.0
+        "support": 980.0
       }
     },
-    "threshold": 0.14925
+    "threshold": 0.14550000000000002
   }
 }
