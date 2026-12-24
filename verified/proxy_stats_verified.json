@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-23T22:37:32.883293+00:00",
-  "total": 416,
+  "timestamp": "2026-12-24T05:02:14.442559+00:00",
+  "total": 357,
   "by_region": {
-    "ru": 38,
-    "eu": 288,
-    "us": 15,
-    "asia": 9,
-    "socks5": 66
+    "ru": 30,
+    "eu": 260,
+    "us": 20,
+    "asia": 11,
+    "socks5": 36
   },
   "top": 100,
   "geoip_mode": "maxminddb",
