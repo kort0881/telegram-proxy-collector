@@ -36,12 +36,24 @@ jobs:
           pip install --quiet -r requirements.txt
 
       - name: Download GeoLite2-Country.mmdb
+        continue-on-error: true
         run: |
           mkdir -p data
-          wget -q -O data/GeoLite2-Country.mmdb \
-            https://raw.githubusercontent.com/Dreamacro/maxmind-geoip/release/Country.mmdb
-          ls -lh data/GeoLite2-Country.mmdb
-          file data/GeoLite2-Country.mmdb
+          rm -f data/GeoLite2-Country.mmdb
+          for url in \
+            https://raw.githubusercontent.com/Dreamacro/maxmind-geoip/release/Country.mmdb \
+            https://raw.githubusercontent.com/Loyalsoldier/geoip/release/Country.mmdb \
+            https://github.com/P3TERX/GeoLite.mmdb/raw/download/GeoLite2-Country.mmdb; do
+            for attempt in 1 2 3; do
+              wget -q --tries=1 --timeout=30 -O data/GeoLite2-Country.mmdb "$url" \
+                && [ -s data/GeoLite2-Country.mmdb ] && break 2
+              echo "download failed ($url, attempt $attempt)"
+              rm -f data/GeoLite2-Country.mmdb
+              sleep $((attempt * 5))
+            done
+          done
+          ls -lh data/GeoLite2-Country.mmdb || echo "no geoip — проверка по стране будет отключена"
+          file data/GeoLite2-Country.mmdb || true
 
       - name: Run Proxy Collector
         timeout-minutes: 35
