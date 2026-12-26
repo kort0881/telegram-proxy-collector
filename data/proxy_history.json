@@ -317,12 +317,12 @@
     "port": 443,
     "secret": "ee76f6583e6b509d946c56287a9ca59dc362726f7773696e672e79616e6465782e636f6d",
     "link": "tg://proxy?server=85.17.89.193&port=443&secret=ee76f6583e6b509d946c56287a9ca59dc362726f7773696e672e79616e6465782e636f6d",
-    "ping": 0.082,
+    "ping": 0.113,
     "region": "ru",
     "domain": "browsing.yandex.com",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-25T19:35:13.569336+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -1448,12 +1448,12 @@
     "port": 443,
     "secret": "44f63df50ec68c8fa7d7ea1347ef6ea4",
     "link": "tg://proxy?server=89.19.217.206&port=443&secret=44f63df50ec68c8fa7d7ea1347ef6ea4",
-    "ping": 0.112,
+    "ping": 0.111,
     "region": "ru",
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-26T12:31:38.583791+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -2501,12 +2501,12 @@
     "port": 443,
     "secret": "3XnnAQIAAQAH8AMDhuJMOt0",
     "link": "tg://proxy?server=194.120.230.120&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0",
-    "ping": 0.091,
+    "ping": 0.117,
     "region": "asia",
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-25T23:43:14.034613+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -2969,12 +2969,12 @@
     "port": 443,
     "secret": "3XnnAQIAAQAH8AMDhuJMOt0",
     "link": "tg://proxy?server=194.120.230.106&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0",
-    "ping": 0.117,
+    "ping": 0.114,
     "region": "asia",
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-24T23:56:14.540027+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -3034,12 +3034,12 @@
     "port": 443,
     "secret": "ee12e7e5f961f258b04af168a1cba6318a6b696d612e7261626f746165742e6f6e6c696e65",
     "link": "tg://proxy?server=kima.rabotaet.online&port=443&secret=ee12e7e5f961f258b04af168a1cba6318a6b696d612e7261626f746165742e6f6e6c696e65",
-    "ping": 0.096,
+    "ping": 0.113,
     "region": "eu",
     "domain": "kima.rabotaet.online",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-26T10:03:23.157188+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -3242,12 +3242,12 @@
     "port": 443,
     "secret": "3XnnAQIAAQAH8AMDhuJMOt0",
     "link": "tg://proxy?server=176.65.135.69&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0",
-    "ping": 0.089,
+    "ping": 0.126,
     "region": "eu",
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-25T19:35:13.569336+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -5946,12 +5946,12 @@
     "port": 443,
     "secret": "dd91e22862830fa52c8ccba7309574af6b",
     "link": "tg://proxy?server=45.43.92.149&port=443&secret=dd91e22862830fa52c8ccba7309574af6b",
-    "ping": 0.146,
+    "ping": 0.115,
     "region": "eu",
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-23T17:02:50.495499+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -6323,12 +6323,12 @@
     "port": 443,
     "secret": "a531a448c0086975f8d2b2508af88971",
     "link": "tg://proxy?server=182.255.94.95&port=443&secret=a531a448c0086975f8d2b2508af88971",
-    "ping": 0.038,
+    "ping": 0.039,
     "region": "us",
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-26T12:31:38.583791+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -6388,12 +6388,12 @@
     "port": 88,
     "secret": "ee0000f00f0f775555fffffff5006e2e69626973636f7474692e79656b74616e65742e636f6d",
     "link": "tg://proxy?server=always.for.you.ir.mausjakaqd.info&port=88&secret=ee0000f00f0f775555fffffff5006e2e69626973636f7474692e79656b74616e65742e636f6d",
-    "ping": 0.105,
+    "ping": 0.128,
     "region": "eu",
     "domain": "biscotti.yektanet.com",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-24T13:20:08.922477+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -6583,12 +6583,12 @@
     "port": 88,
     "secret": "ee0000f00f0f775555fffffff5006e2e696d656469612e737465616d706f77657265642e636f6d",
     "link": "tg://proxy?server=iranian-cheetah.ir.the-nice-mtproto.info&port=88&secret=ee0000f00f0f775555fffffff5006e2e696d656469612e737465616d706f77657265642e636f6d",
-    "ping": 0.087,
+    "ping": 0.13,
     "region": "eu",
     "domain": "media.steampowered.com",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-25T23:43:14.034613+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -6596,12 +6596,12 @@
     "port": 443,
     "secret": "ee100bf723c989ac93cf96a44e108fe87e6769746875622e636f6d",
     "link": "tg://proxy?server=37.114.37.93&port=443&secret=ee100bf723c989ac93cf96a44e108fe87e6769746875622e636f6d",
-    "ping": 0.122,
+    "ping": 0.118,
     "region": "eu",
     "domain": "github.com",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-26T12:31:38.583791+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -6973,12 +6973,12 @@
     "port": 31337,
     "secret": "5dea1289c61729a9edad8687f1901f64",
     "link": "tg://proxy?server=194.31.143.183&port=31337&secret=5dea1289c61729a9edad8687f1901f64",
-    "ping": 0.113,
+    "ping": 0.112,
     "region": "us",
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-26T12:31:38.583791+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -6999,12 +6999,12 @@
     "port": 443,
     "secret": "47f9c87396f3571bd9c77c6ae636cd9f",
     "link": "tg://proxy?server=104.167.196.249&port=443&secret=47f9c87396f3571bd9c77c6ae636cd9f",
-    "ping": 0.045,
+    "ping": 0.049,
     "region": "us",
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-26T12:31:38.583791+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -7038,12 +7038,12 @@
     "port": 7443,
     "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
     "link": "tg://proxy?server=83.243.86.244&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
-    "ping": 0.128,
+    "ping": 0.122,
     "region": "eu",
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-26T12:31:38.583791+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -7051,12 +7051,12 @@
     "port": 443,
     "secret": "9f6c1058cada063b8372432f1fbc056e",
     "link": "tg://proxy?server=144.124.243.131&port=443&secret=9f6c1058cada063b8372432f1fbc056e",
-    "ping": 0.124,
+    "ping": 0.105,
     "region": "eu",
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-26T12:31:38.583791+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -7207,12 +7207,12 @@
     "port": 443,
     "secret": "083fe0c452e2407d835537872f097c54",
     "link": "tg://proxy?server=51.158.201.123&port=443&secret=083fe0c452e2407d835537872f097c54",
-    "ping": 0.106,
+    "ping": 0.111,
     "region": "eu",
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-25T13:09:16.687605+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -7259,12 +7259,12 @@
     "port": 443,
     "secret": "ee11985e50ce5ca6ab48a4805eb490f1",
     "link": "tg://proxy?server=54.37.17.251&port=443&secret=ee11985e50ce5ca6ab48a4805eb490f1",
-    "ping": 0.116,
+    "ping": 0.113,
     "region": "eu",
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-26T12:31:38.583791+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -7558,12 +7558,12 @@
     "port": 88,
     "secret": "ee0000f00f0f775555fffffff5006e2e69626973636f7474692e79656b74616e65742e636f6d",
     "link": "tg://proxy?server=full-vasl.ir-xyz.gdhbvjshjrf.info&port=88&secret=ee0000f00f0f775555fffffff5006e2e69626973636f7474692e79656b74616e65742e636f6d",
-    "ping": 0.119,
+    "ping": 0.128,
     "region": "eu",
     "domain": "biscotti.yektanet.com",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-26T12:31:38.583791+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -7597,12 +7597,12 @@
     "port": 49006,
     "secret": "ee71930045b72061b0f735dd53cffa23637777772e706c61792e676f6f676c652e636f6d",
     "link": "tg://proxy?server=18.203.83.89&port=49006&secret=ee71930045b72061b0f735dd53cffa23637777772e706c61792e676f6f676c652e636f6d",
-    "ping": 0.084,
+    "ping": 0.099,
     "region": "eu",
     "domain": "www.play.google.com",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-26T10:03:23.157188+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -7636,12 +7636,12 @@
     "port": 443,
     "secret": "d728c6fa0cbe346de6e350fe3979c2bd",
     "link": "tg://proxy?server=72.14.155.147&port=443&secret=d728c6fa0cbe346de6e350fe3979c2bd",
-    "ping": 0.04,
+    "ping": 0.05,
     "region": "us",
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-26T12:31:38.583791+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -7896,12 +7896,12 @@
     "port": 443,
     "secret": "fe8dcd3f3c21acbd2d4446e2d18ee952",
     "link": "tg://proxy?server=207.244.252.171&port=443&secret=fe8dcd3f3c21acbd2d4446e2d18ee952",
-    "ping": 0.017,
+    "ping": 0.023,
     "region": "us",
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-26T12:31:38.583791+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -8000,12 +8000,12 @@
     "port": 2096,
     "secret": "7e46c440b7ad67520f7ae184478e79cd",
     "link": "tg://proxy?server=206.71.158.23&port=2096&secret=7e46c440b7ad67520f7ae184478e79cd",
-    "ping": 0.129,
+    "ping": 0.121,
     "region": "eu",
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-26T12:31:38.583791+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -8026,12 +8026,12 @@
     "port": 7443,
     "secret": "79e344818749bd7ac519130220c25d09",
     "link": "tg://proxy?server=83.243.86.244&port=7443&secret=79e344818749bd7ac519130220c25d09",
-    "ping": 0.167,
+    "ping": 0.115,
     "region": "eu",
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-23T08:36:27.324810+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -8078,12 +8078,12 @@
     "port": 443,
     "secret": "083fe0c452e2407d835537872f097c54",
     "link": "tg://proxy?server=51.158.202.65&port=443&secret=083fe0c452e2407d835537872f097c54",
-    "ping": 0.123,
+    "ping": 0.107,
     "region": "eu",
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-26T12:31:38.583791+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -8091,12 +8091,12 @@
     "port": 500,
     "secret": "3a6a4503ca7236177748fdf2ad70acad",
     "link": "tg://proxy?server=45.131.213.52&port=500&secret=3a6a4503ca7236177748fdf2ad70acad",
-    "ping": 0.125,
+    "ping": 0.134,
     "region": "eu",
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-26T12:31:38.583791+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -8117,12 +8117,12 @@
     "port": 443,
     "secret": "f1d9d508b12a71a2cae3116e294dbf69",
     "link": "tg://proxy?server=144.31.40.65&port=443&secret=f1d9d508b12a71a2cae3116e294dbf69",
-    "ping": 0.121,
+    "ping": 0.122,
     "region": "us",
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-26T12:31:38.583791+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -8130,12 +8130,12 @@
     "port": 443,
     "secret": "EERighJJvXrFGRMCIMJdCQ",
     "link": "tg://proxy?server=45.94.31.240&port=443&secret=EERighJJvXrFGRMCIMJdCQ",
-    "ping": 0.111,
+    "ping": 0.124,
     "region": "eu",
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-26T12:31:38.583791+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -8169,12 +8169,12 @@
     "port": 7443,
     "secret": "79e344818749bd7ac519130220c25d09",
     "link": "tg://proxy?server=yaghoub.leys.safari.ir.igakwvwa.info&port=7443&secret=79e344818749bd7ac519130220c25d09",
-    "ping": 0.127,
+    "ping": 0.112,
     "region": "eu",
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-24T23:56:14.540027+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -8234,12 +8234,12 @@
     "port": 2020,
     "secret": "00000000000000000000000000000000",
     "link": "tg://proxy?server=web.esantion.info&port=2020&secret=00000000000000000000000000000000",
-    "ping": 0.13,
+    "ping": 0.121,
     "region": "eu",
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-26T12:31:38.583791+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -8247,12 +8247,12 @@
     "port": 443,
     "secret": "b07bb2d61355ebe24f04acd63df5fd0d",
     "link": "tg://proxy?server=185.167.97.55&port=443&secret=b07bb2d61355ebe24f04acd63df5fd0d",
-    "ping": 0.12,
+    "ping": 0.118,
     "region": "eu",
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-26T12:31:38.583791+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -8312,12 +8312,12 @@
     "port": 7443,
     "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
     "link": "tg://proxy?server=Yaghoub.Leys.Safari.ir.igakwvwa.info&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
-    "ping": 0.134,
+    "ping": 0.114,
     "region": "eu",
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-26T12:31:38.583791+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -8325,12 +8325,12 @@
     "port": 443,
     "secret": "6df09696ed9579bc8a3bb0699d28dc06",
     "link": "tg://proxy?server=88.198.11.59&port=443&secret=6df09696ed9579bc8a3bb0699d28dc06",
-    "ping": 0.122,
+    "ping": 0.133,
     "region": "eu",
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-26T12:31:38.583791+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -8338,12 +8338,12 @@
     "port": 443,
     "secret": "dd79e7010200010007f0030386e24c3add",
     "link": "tg://proxy?server=194.120.230.120&port=443&secret=dd79e7010200010007f0030386e24c3add",
-    "ping": 0.104,
+    "ping": 0.122,
     "region": "asia",
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-26T10:03:23.157188+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -8351,12 +8351,12 @@
     "port": 443,
     "secret": "79e344818749bd7ac519130220c25d09",
     "link": "tg://proxy?server=91.107.172.155&port=443&secret=79e344818749bd7ac519130220c25d09",
-    "ping": 0.123,
+    "ping": 0.12,
     "region": "eu",
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-26T12:31:38.583791+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -8377,12 +8377,12 @@
     "port": 443,
     "secret": "3XnnAQIAAQAH8AMDhuJMOt0",
     "link": "tg://proxy?server=91.107.140.144&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0",
-    "ping": 0.096,
+    "ping": 0.13,
     "region": "eu",
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-25T23:43:14.034613+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -8403,12 +8403,12 @@
     "port": 7777,
     "secret": "18f6873694820990940da32873c239bd",
     "link": "tg://proxy?server=94.156.112.85&port=7777&secret=18f6873694820990940da32873c239bd",
-    "ping": 0.131,
+    "ping": 0.126,
     "region": "eu",
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-26T12:31:38.583791+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -8442,12 +8442,12 @@
     "port": 4443,
     "secret": "eeee4026e99e99216664b0cb156da676d7707777772e636c6f7564666c6172652e636f6d",
     "link": "tg://proxy?server=79.137.196.223&port=4443&secret=eeee4026e99e99216664b0cb156da676d7707777772e636c6f7564666c6172652e636f6d",
-    "ping": 0.125,
+    "ping": 0.133,
     "region": "us",
     "domain": "pwww.cloudflare.com",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-26T12:31:38.583791+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -8455,12 +8455,12 @@
     "port": 443,
     "secret": "ee1603010200010001fc030386e24c3add7777772e7961686f6f2e636f6d",
     "link": "tg://proxy?server=win.golgoli1.co.uk&port=443&secret=ee1603010200010001fc030386e24c3add7777772e7961686f6f2e636f6d",
-    "ping": 0.097,
+    "ping": 0.134,
     "region": "eu",
     "domain": "www.yahoo.com",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-23T01:58:27.869474+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -8481,12 +8481,12 @@
     "port": 443,
     "secret": "EERighJJvXrFGRMCIMJdCQ",
     "link": "tg://proxy?server=45.94.31.200&port=443&secret=EERighJJvXrFGRMCIMJdCQ",
-    "ping": 0.138,
+    "ping": 0.111,
     "region": "eu",
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-26T12:31:38.583791+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -8494,12 +8494,12 @@
     "port": 443,
     "secret": "ee60255f3756112c304340ab9d7573a8",
     "link": "tg://proxy?server=46.38.233.231&port=443&secret=ee60255f3756112c304340ab9d7573a8",
-    "ping": 0.126,
+    "ping": 0.122,
     "region": "eu",
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-26T12:31:38.583791+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -8520,12 +8520,12 @@
     "port": 443,
     "secret": "104462821249bd7ac519130220c25d09",
     "link": "tg://proxy?server=45.94.31.200&port=443&secret=104462821249bd7ac519130220c25d09",
-    "ping": 0.118,
+    "ping": 0.126,
     "region": "eu",
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-26T12:31:38.583791+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -8533,12 +8533,12 @@
     "port": 2020,
     "secret": "AAAAAAAAAAAAAAAAAAAAAA==",
     "link": "tg://proxy?server=server83.esantion.info&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA==",
-    "ping": 0.129,
+    "ping": 0.127,
     "region": "eu",
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-26T12:31:38.583791+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -8598,12 +8598,12 @@
     "port": 2053,
     "secret": "ee1603010200010001fc030386e24c3add706c61792e676f6f676c652e636f6d",
     "link": "tg://proxy?server=book.malavanann.co.uk&port=2053&secret=ee1603010200010001fc030386e24c3add706c61792e676f6f676c652e636f6d",
-    "ping": 0.106,
+    "ping": 0.123,
     "region": "eu",
     "domain": "play.google.com",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-21T04:12:47.597156+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -8637,12 +8637,12 @@
     "port": 443,
     "secret": "104462821249bd7ac519130220c25d09",
     "link": "tg://proxy?server=45.94.31.240&port=443&secret=104462821249bd7ac519130220c25d09",
-    "ping": 0.099,
+    "ping": 0.118,
     "region": "eu",
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-26T10:03:23.157188+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -8676,12 +8676,12 @@
     "port": 2096,
     "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
     "link": "tg://proxy?server=great.cipservice.co.uk&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ",
-    "ping": 0.133,
+    "ping": 0.129,
     "region": "eu",
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-25T13:09:16.687605+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -8767,12 +8767,12 @@
     "port": 443,
     "secret": "3XnnAQIAAQAH8AMDhuJMOt0",
     "link": "tg://proxy?server=168.119.142.46&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0",
-    "ping": 0.128,
+    "ping": 0.133,
     "region": "eu",
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-26T12:31:38.583791+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -8954,7 +8954,7 @@
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-26T12:31:38.583791+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -8988,12 +8988,12 @@
     "port": 443,
     "secret": "ee3f3029ccbc44a2e45ed7c195017c1dae617a7572652e6d6963726f736f66742e636f6d",
     "link": "tg://proxy?server=146.103.57.52&port=443&secret=ee3f3029ccbc44a2e45ed7c195017c1dae617a7572652e6d6963726f736f66742e636f6d",
-    "ping": 0.1,
+    "ping": 0.124,
     "region": "eu",
     "domain": "azure.microsoft.com",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-26T10:03:23.157188+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -9040,12 +9040,12 @@
     "port": 443,
     "secret": "dd79e7010200010007f0030386e24c3add",
     "link": "tg://proxy?server=91.107.140.144&port=443&secret=dd79e7010200010007f0030386e24c3add",
-    "ping": 0.125,
+    "ping": 0.136,
     "region": "eu",
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-25T13:09:16.687605+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -9053,12 +9053,12 @@
     "port": 443,
     "secret": "00000000000000000000000000000000",
     "link": "tg://proxy?server=server2.esantion.info&port=443&secret=00000000000000000000000000000000",
-    "ping": 0.127,
+    "ping": 0.128,
     "region": "eu",
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-26T12:31:38.583791+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -9092,12 +9092,12 @@
     "port": 443,
     "secret": "eeee525b778775d1c3b1e2beb8af08e2017777772e636c6f7564666c6172652e636f6d",
     "link": "tg://proxy?server=79.137.196.223&port=443&secret=eeee525b778775d1c3b1e2beb8af08e2017777772e636c6f7564666c6172652e636f6d",
-    "ping": 0.101,
+    "ping": 0.132,
     "region": "us",
     "domain": "www.cloudflare.com",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-25T19:35:13.569336+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -9157,12 +9157,12 @@
     "port": 443,
     "secret": "00000000000000000000000000000000",
     "link": "tg://proxy?server=www.esantion.info&port=443&secret=00000000000000000000000000000000",
-    "ping": 0.119,
+    "ping": 0.115,
     "region": "eu",
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-26T12:31:38.583791+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -9170,12 +9170,12 @@
     "port": 443,
     "secret": "bee9e1dfa688087f34f9418a01800220",
     "link": "tg://proxy?server=82.22.40.157&port=443&secret=bee9e1dfa688087f34f9418a01800220",
-    "ping": 0.132,
+    "ping": 0.128,
     "region": "eu",
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-26T12:31:38.583791+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -9209,12 +9209,12 @@
     "port": 443,
     "secret": "dd616cf892574b078aab3f73e63b8b7df4",
     "link": "tg://proxy?server=193.23.212.77&port=443&secret=dd616cf892574b078aab3f73e63b8b7df4",
-    "ping": 0.1,
+    "ping": 0.129,
     "region": "us",
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-21T22:51:42.312643+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -9261,12 +9261,12 @@
     "port": 2096,
     "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
     "link": "tg://proxy?server=star.talebi.co.uk&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ",
-    "ping": 0.134,
+    "ping": 0.136,
     "region": "eu",
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-26T12:31:38.583791+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -9443,12 +9443,12 @@
     "port": 443,
     "secret": "AAAAAAAAAAAAAAAAAAAAAA==",
     "link": "tg://proxy?server=api.esantion.info&port=443&secret=AAAAAAAAAAAAAAAAAAAAAA==",
-    "ping": 0.117,
+    "ping": 0.134,
     "region": "eu",
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-26T12:31:38.583791+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -9508,12 +9508,12 @@
     "port": 2020,
     "secret": "00000000000000000000000000000000",
     "link": "tg://proxy?server=server3.esantion.info&port=2020&secret=00000000000000000000000000000000",
-    "ping": 0.113,
+    "ping": 0.131,
     "region": "eu",
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-26T12:31:38.583791+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -9521,12 +9521,12 @@
     "port": 53627,
     "secret": "ee42eb79c1df22d7be6de261ce63082a4d31632e7275",
     "link": "tg://proxy?server=176.57.69.182&port=53627&secret=ee42eb79c1df22d7be6de261ce63082a4d31632e7275",
-    "ping": 0.106,
+    "ping": 0.107,
     "region": "ru",
     "domain": "1c.ru",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-26T12:31:38.583791+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -9573,12 +9573,12 @@
     "port": 443,
     "secret": "dd79e7010200010007f0030386e24c3add",
     "link": "tg://proxy?server=103.161.35.56&port=443&secret=dd79e7010200010007f0030386e24c3add",
-    "ping": 0.124,
+    "ping": 0.122,
     "region": "asia",
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-26T12:31:38.583791+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -9586,12 +9586,12 @@
     "port": 443,
     "secret": "AAAAAAAAAAAAAAAAAAAAAA==",
     "link": "tg://proxy?server=www.esantion.info&port=443&secret=AAAAAAAAAAAAAAAAAAAAAA==",
-    "ping": 0.104,
+    "ping": 0.114,
     "region": "eu",
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-26T10:03:23.157188+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -9638,12 +9638,12 @@
     "port": 443,
     "secret": "ee89b909cdd8c084a1c43921dc9ee18986636c6f7564666c6172652e636f6d",
     "link": "tg://proxy?server=146.103.41.211&port=443&secret=ee89b909cdd8c084a1c43921dc9ee18986636c6f7564666c6172652e636f6d",
-    "ping": 0.123,
+    "ping": 0.118,
     "region": "us",
     "domain": "cloudflare.com",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-25T13:09:16.687605+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -9742,12 +9742,12 @@
     "port": 2020,
     "secret": "AAAAAAAAAAAAAAAAAAAAAA==",
     "link": "tg://proxy?server=web.esantion.info&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA==",
-    "ping": 0.108,
+    "ping": 0.118,
     "region": "eu",
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-26T10:03:23.157188+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -9807,12 +9807,12 @@
     "port": 2020,
     "secret": "00000000000000000000000000000000",
     "link": "tg://proxy?server=server2.esantion.info&port=2020&secret=00000000000000000000000000000000",
-    "ping": 0.09,
+    "ping": 0.124,
     "region": "eu",
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-25T23:43:14.034613+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -9911,12 +9911,12 @@
     "port": 7443,
     "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
     "link": "tg://proxy?server=Yaghoub.Leys.Safari.ir.igakwvwa.info.&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
-    "ping": 0.088,
+    "ping": 0.109,
     "region": "eu",
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-23T01:58:27.869474+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -9976,12 +9976,12 @@
     "port": 2096,
     "secret": "79e344818749bd7ac519130220c25d09",
     "link": "tg://proxy?server=star.talebi.co.uk&port=2096&secret=79e344818749bd7ac519130220c25d09",
-    "ping": 0.109,
+    "ping": 0.123,
     "region": "eu",
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-23T22:37:32.883293+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -10340,12 +10340,12 @@
     "port": 443,
     "secret": "dd79e7010200010007f0030386e24c3add",
     "link": "tg://proxy?server=168.119.142.46&port=443&secret=dd79e7010200010007f0030386e24c3add",
-    "ping": 0.104,
+    "ping": 0.122,
     "region": "eu",
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-26T10:03:23.157188+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -10587,12 +10587,12 @@
     "port": 443,
     "secret": "00000000000000000000000000000000",
     "link": "tg://proxy?server=dpi.esantion.info&port=443&secret=00000000000000000000000000000000",
-    "ping": 0.087,
+    "ping": 0.113,
     "region": "eu",
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-25T23:43:14.034613+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -10704,12 +10704,12 @@
     "port": 8880,
     "secret": "eef706629a776e7fda0a10e5cceaecb5007777772e676f6f676c652e636f6d",
     "link": "tg://proxy?server=82.39.154.188&port=8880&secret=eef706629a776e7fda0a10e5cceaecb5007777772e676f6f676c652e636f6d",
-    "ping": 0.1,
+    "ping": 0.116,
     "region": "eu",
     "domain": "www.google.com",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-26T10:03:23.157188+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -10795,12 +10795,12 @@
     "port": 443,
     "secret": "db047914d9f76a203ca9e2d3d78edd03",
     "link": "tg://proxy?server=144.31.148.11&port=443&secret=db047914d9f76a203ca9e2d3d78edd03",
-    "ping": 0.122,
+    "ping": 0.118,
     "region": "eu",
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-26T12:31:38.583791+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -10873,12 +10873,12 @@
     "port": 443,
     "secret": "AAAAAAAAAAAAAAAAAAAAAA==",
     "link": "tg://proxy?server=proxy-daemi-s1.esantion.info&port=443&secret=AAAAAAAAAAAAAAAAAAAAAA==",
-    "ping": 0.127,
+    "ping": 0.129,
     "region": "eu",
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-26T12:31:38.583791+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -10990,12 +10990,12 @@
     "port": 443,
     "secret": "eecaab8aa7d969dbdb8a28fd187e52e26c312e66697870726963652e6f6e6c696e65",
     "link": "tg://proxy?server=156.9.34.65&port=443&secret=eecaab8aa7d969dbdb8a28fd187e52e26c312e66697870726963652e6f6e6c696e65",
-    "ping": 0.109,
+    "ping": 0.113,
     "region": "eu",
     "domain": "1.fixprice.online",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-26T12:31:38.583791+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -11029,12 +11029,12 @@
     "port": 20443,
     "secret": "ee19cebd24e6780701cc9839053c6da7677777772e636c6f7564666c6172652e636f6d",
     "link": "tg://proxy?server=79.137.196.223&port=20443&secret=ee19cebd24e6780701cc9839053c6da7677777772e636c6f7564666c6172652e636f6d",
-    "ping": 0.095,
+    "ping": 0.133,
     "region": "us",
     "domain": "www.cloudflare.com",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-25T23:43:14.034613+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -11068,12 +11068,12 @@
     "port": 443,
     "secret": "ee69e899d89ec68e220ca177557322b27f63686565736563726166742e6f6e6c696e65",
     "link": "tg://proxy?server=80.47.31.106&port=443&secret=ee69e899d89ec68e220ca177557322b27f63686565736563726166742e6f6e6c696e65",
-    "ping": 0.099,
+    "ping": 0.124,
     "region": "eu",
     "domain": "cheesecraft.online",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-25T23:43:14.034613+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -11094,12 +11094,12 @@
     "port": 443,
     "secret": "eef767ebee5708dadc985d58ad6e04560664726976652e676f6f676c652e636f6d",
     "link": "tg://proxy?server=191.44.90.11&port=443&secret=eef767ebee5708dadc985d58ad6e04560664726976652e676f6f676c652e636f6d",
-    "ping": 0.124,
+    "ping": 0.129,
     "region": "eu",
     "domain": "drive.google.com",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-26T12:31:38.583791+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -11341,12 +11341,12 @@
     "port": 443,
     "secret": "3XnnAQIAAQAH8AMDhuJMOt0",
     "link": "tg://proxy?server=168.119.142.36&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0",
-    "ping": 0.128,
+    "ping": 0.126,
     "region": "eu",
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-26T12:31:38.583791+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -11458,12 +11458,12 @@
     "port": 443,
     "secret": "eeed0542373d8297f689458ff7dd1a4ba87777772e636c6f7564666c6172652e636f6d",
     "link": "tg://proxy?server=212.147.241.136&port=443&secret=eeed0542373d8297f689458ff7dd1a4ba87777772e636c6f7564666c6172652e636f6d",
-    "ping": 0.152,
+    "ping": 0.135,
     "region": "us",
     "domain": "www.cloudflare.com",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-25T04:52:59.709062+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -11575,12 +11575,12 @@
     "port": 7443,
     "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
     "link": "tg://proxy?server=Pooriyaye-vali.ir.igakwvwa.info&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
-    "ping": 0.124,
+    "ping": 0.136,
     "region": "eu",
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-26T12:31:38.583791+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -11601,12 +11601,12 @@
     "port": 7443,
     "secret": "79e344818749bd7ac519130220c25d09",
     "link": "tg://proxy?server=pooriyaye-vali.ir.igakwvwa.info&port=7443&secret=79e344818749bd7ac519130220c25d09",
-    "ping": 0.122,
+    "ping": 0.132,
     "region": "eu",
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-26T12:31:38.583791+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -11692,12 +11692,12 @@
     "port": 8880,
     "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
     "link": "tg://proxy?server=yek.ionox.co.uk&port=8880&secret=eeNEgYdJvXrFGRMCIMJdCQ",
-    "ping": 0.13,
+    "ping": 0.126,
     "region": "eu",
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-26T12:31:38.583791+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -11809,12 +11809,12 @@
     "port": 443,
     "secret": "dd8d093773085b546c7add859281992a0a",
     "link": "tg://proxy?server=tatu.quki-hub.com&port=443&secret=dd8d093773085b546c7add859281992a0a",
-    "ping": 0.11,
+    "ping": 0.128,
     "region": "eu",
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-26T10:03:23.157188+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -12264,12 +12264,12 @@
     "port": 443,
     "secret": "5ec23bf5a3e0af6002eedf02a9577237",
     "link": "tg://proxy?server=195.10.227.48&port=443&secret=5ec23bf5a3e0af6002eedf02a9577237",
-    "ping": 0.106,
+    "ping": 0.118,
     "region": "eu",
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-26T12:31:38.583791+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -12420,12 +12420,12 @@
     "port": 443,
     "secret": "eeba80b186aff11142163952de1e7c8f6c706574726f766963682e7275",
     "link": "tg://proxy?server=13.61.46.191&port=443&secret=eeba80b186aff11142163952de1e7c8f6c706574726f766963682e7275",
-    "ping": 0.114,
+    "ping": 0.129,
     "region": "ru",
     "domain": "petrovich.ru",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-26T10:03:23.157188+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -12602,12 +12602,12 @@
     "port": 443,
     "secret": "3f724d6d3981441a1cf77e8ae47c7f41",
     "link": "tg://proxy?server=62.83.173.241&port=443&secret=3f724d6d3981441a1cf77e8ae47c7f41",
-    "ping": 0.123,
+    "ping": 0.121,
     "region": "eu",
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-26T12:31:38.583791+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -12745,12 +12745,12 @@
     "port": 443,
     "secret": "8ab657a7dc20c566dec2da8c37fca122",
     "link": "tg://proxy?server=94.183.203.127&port=443&secret=8ab657a7dc20c566dec2da8c37fca122",
-    "ping": 0.109,
+    "ping": 0.108,
     "region": "asia",
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-26T12:31:38.583791+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -12776,7 +12776,7 @@
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-26T12:31:38.583791+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -12888,12 +12888,12 @@
     "port": 7443,
     "secret": "79e344818749bd7ac519130220c25d09",
     "link": "tg://proxy?server=ariobarzanes.ir.igakwvwa.info&port=7443&secret=79e344818749bd7ac519130220c25d09",
-    "ping": 0.107,
+    "ping": 0.132,
     "region": "eu",
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-26T10:03:23.157188+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -12901,12 +12901,12 @@
     "port": 7443,
     "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
     "link": "tg://proxy?server=Ariobarzanes.ir.igakwvwa.info&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
-    "ping": 0.109,
+    "ping": 0.126,
     "region": "eu",
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-26T12:31:38.583791+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -13005,12 +13005,12 @@
     "port": 7443,
     "secret": "79e344818749bd7ac519130220c25d09",
     "link": "tg://proxy?server=2.27.243.130&port=7443&secret=79e344818749bd7ac519130220c25d09",
-    "ping": 0.109,
+    "ping": 0.106,
     "region": "us",
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-26T12:31:38.583791+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -13018,12 +13018,12 @@
     "port": 7443,
     "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
     "link": "tg://proxy?server=Ariobarzanes.ir.igakwvwa.info.&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
-    "ping": 0.086,
+    "ping": 0.126,
     "region": "eu",
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-25T19:35:13.569336+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -13031,12 +13031,12 @@
     "port": 2020,
     "secret": "00000000000000000000000000000000",
     "link": "tg://proxy?server=212.108.98.105.aprawood.ir&port=2020&secret=00000000000000000000000000000000",
-    "ping": 0.117,
+    "ping": 0.131,
     "region": "eu",
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-24T23:56:14.540027+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -13200,12 +13200,12 @@
     "port": 443,
     "secret": "ee04daa35f7150d1d16c43f270c26831086a61726b6f2e6d79726b612e6469676974616c",
     "link": "tg://proxy?server=barsik.subaru-volga.com&port=443&secret=ee04daa35f7150d1d16c43f270c26831086a61726b6f2e6d79726b612e6469676974616c",
-    "ping": 0.122,
+    "ping": 0.13,
     "region": "asia",
     "domain": "jarko.myrka.digital",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-25T13:09:16.687605+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -13369,12 +13369,12 @@
     "port": 443,
     "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
     "link": "tg://proxy?server=2.28.74.20&port=443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
-    "ping": 0.126,
+    "ping": 0.129,
     "region": "eu",
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-26T12:31:38.583791+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -13382,12 +13382,12 @@
     "port": 443,
     "secret": "79e344818749bd7ac519130220c25d09",
     "link": "tg://proxy?server=2.28.74.20&port=443&secret=79e344818749bd7ac519130220c25d09",
-    "ping": 0.126,
+    "ping": 0.128,
     "region": "eu",
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-26T12:31:38.583791+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -13525,12 +13525,12 @@
     "port": 7443,
     "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
     "link": "tg://proxy?server=arash-kamangir.ir.igakwvwa.info&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
-    "ping": 0.12,
+    "ping": 0.13,
     "region": "eu",
     "domain": "",
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
-    "seen_at": "2026-12-26T12:31:38.583791+00:00"
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   },
   {
     "type": "mtproto",
@@ -13882,5 +13882,83 @@
     "method": "TELEGRAM_OK",
     "probe_resistant": false,
     "seen_at": "2026-12-26T12:31:38.583791+00:00"
+  },
+  {
+    "type": "mtproto",
+    "host": "45.65.8.87",
+    "port": 443,
+    "secret": "dd27729feca8dbcd8008c3fa4f12d92793",
+    "link": "tg://proxy?server=45.65.8.87&port=443&secret=dd27729feca8dbcd8008c3fa4f12d92793",
+    "ping": 0.112,
+    "region": "eu",
+    "domain": "",
+    "method": "TELEGRAM_OK",
+    "probe_resistant": false,
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
+  },
+  {
+    "type": "mtproto",
+    "host": "arash-kamangir.ir.igakwvwa.info.",
+    "port": 7443,
+    "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
+    "link": "tg://proxy?server=arash-kamangir.ir.igakwvwa.info.&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+    "ping": 0.121,
+    "region": "eu",
+    "domain": "",
+    "method": "TELEGRAM_OK",
+    "probe_resistant": false,
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
+  },
+  {
+    "type": "mtproto",
+    "host": "awd.subaru-volga.com",
+    "port": 443,
+    "secret": "ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974616c",
+    "link": "tg://proxy?server=awd.subaru-volga.com&port=443&secret=ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974616c",
+    "ping": 0.131,
+    "region": "asia",
+    "domain": "lynette.myrka.digital",
+    "method": "TELEGRAM_OK",
+    "probe_resistant": false,
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
+  },
+  {
+    "type": "mtproto",
+    "host": "91.234.147.6.aprawood.ir",
+    "port": 2020,
+    "secret": "AAAAAAAAAAAAAAAAAAAAAA==",
+    "link": "tg://proxy?server=91.234.147.6.aprawood.ir&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA==",
+    "ping": 0.133,
+    "region": "eu",
+    "domain": "",
+    "method": "TELEGRAM_OK",
+    "probe_resistant": false,
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
+  },
+  {
+    "type": "mtproto",
+    "host": "red.telehelp.top",
+    "port": 443,
+    "secret": "eefa58f5720fab51caf38ad09ee80c16d964726976652e676f6f676c652e636f6d",
+    "link": "tg://proxy?server=red.telehelp.top&port=443&secret=eefa58f5720fab51caf38ad09ee80c16d964726976652e676f6f676c652e636f6d",
+    "ping": 0.134,
+    "region": "eu",
+    "domain": "drive.google.com",
+    "method": "TELEGRAM_OK",
+    "probe_resistant": false,
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
+  },
+  {
+    "type": "mtproto",
+    "host": "eyiran.suser.ir",
+    "port": 2020,
+    "secret": "AAAAAAAAAAAAAAAAAAAAAA%3D%3D",
+    "link": "tg://proxy?server=eyiran.suser.ir&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D",
+    "ping": 0.135,
+    "region": "eu",
+    "domain": "",
+    "method": "TELEGRAM_OK",
+    "probe_resistant": false,
+    "seen_at": "2026-12-26T18:39:16.921506+00:00"
   }
 ]
