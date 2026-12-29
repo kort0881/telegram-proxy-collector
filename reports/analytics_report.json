@@ -1,67 +1,67 @@
 {
-  "timestamp": "2026-12-29T14:42:12.190183+00:00",
+  "timestamp": "2026-12-29T17:45:55.961990+00:00",
   "metrics": {
-    "total": 1201,
-    "pings_count": 1201,
-    "median_ping": 0.109,
-    "mean_ping": 0.106,
-    "stdev_ping": 0.037,
-    "good_thr": 0.109,
-    "bad_thr": 0.273,
-    "good": 602,
-    "medium": 599,
+    "total": 1230,
+    "pings_count": 1230,
+    "median_ping": 0.112,
+    "mean_ping": 0.109,
+    "stdev_ping": 0.038,
+    "good_thr": 0.112,
+    "bad_thr": 0.28,
+    "good": 622,
+    "medium": 608,
     "bad": 0,
     "regions": {
-      "eu": 934,
-      "us": 170,
-      "asia": 29,
-      "ru": 68
+      "eu": 955,
+      "us": 175,
+      "asia": 35,
+      "ru": 65
     },
     "types": {
-      "mtproto": 1201
+      "mtproto": 1230
     }
   },
   "recommendations": {
     "recommended_timeout_mt": 8,
     "recommended_max_ping": 1.5,
     "recommended_workers": 300,
-    "current_avg_ping": 0.106,
-    "current_median_ping": 0.109,
-    "current_stdev_ping": 0.037,
-    "total_proxies": 1201,
-    "trend_median_ping": 0.0,
+    "current_avg_ping": 0.109,
+    "current_median_ping": 0.112,
+    "current_stdev_ping": 0.038,
+    "total_proxies": 1230,
+    "trend_median_ping": 0.003,
     "trend_direction": "stable"
   },
-  "anomalies_count": 60,
+  "anomalies_count": 62,
   "model": {
-    "cv_f1": 0.9991,
+    "cv_f1": 1.0,
     "report": {
       "0": {
         "precision": 1.0,
         "recall": 1.0,
         "f1-score": 1.0,
-        "support": 51.0
+        "support": 16.0
       },
       "1": {
         "precision": 1.0,
         "recall": 1.0,
         "f1-score": 1.0,
-        "support": 1150.0
+        "support": 1214.0
       },
       "accuracy": 1.0,
       "macro avg": {
         "precision": 1.0,
         "recall": 1.0,
         "f1-score": 1.0,
-        "support": 1201.0
+        "support": 1230.0
       },
       "weighted avg": {
         "precision": 1.0,
         "recall": 1.0,
         "f1-score": 1.0,
-        "support": 1201.0
+        "support": 1230.0
       }
     },
-    "threshold": 0.1635
+    "threshold": 0.168
   }
 }
