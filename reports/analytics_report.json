@@ -1,38 +1,38 @@
 {
-  "timestamp": "2026-12-28T15:42:45.924223+00:00",
+  "timestamp": "2026-12-29T00:29:30.507048+00:00",
   "metrics": {
-    "total": 1151,
-    "pings_count": 1151,
-    "median_ping": 0.105,
-    "mean_ping": 0.107,
-    "stdev_ping": 0.04,
-    "good_thr": 0.105,
-    "bad_thr": 0.263,
+    "total": 1160,
+    "pings_count": 1160,
+    "median_ping": 0.106,
+    "mean_ping": 0.106,
+    "stdev_ping": 0.039,
+    "good_thr": 0.106,
+    "bad_thr": 0.265,
     "good": 584,
-    "medium": 567,
+    "medium": 576,
     "bad": 0,
     "regions": {
-      "eu": 879,
-      "us": 167,
-      "ru": 76,
+      "eu": 886,
+      "us": 168,
+      "ru": 77,
       "asia": 29
     },
     "types": {
-      "mtproto": 1151
+      "mtproto": 1160
     }
   },
   "recommendations": {
     "recommended_timeout_mt": 8,
     "recommended_max_ping": 1.5,
     "recommended_workers": 300,
-    "current_avg_ping": 0.107,
-    "current_median_ping": 0.105,
-    "current_stdev_ping": 0.04,
-    "total_proxies": 1151,
-    "trend_median_ping": 0.002,
+    "current_avg_ping": 0.106,
+    "current_median_ping": 0.106,
+    "current_stdev_ping": 0.039,
+    "total_proxies": 1160,
+    "trend_median_ping": 0.001,
     "trend_direction": "stable"
   },
-  "anomalies_count": 57,
+  "anomalies_count": 58,
   "model": {
     "cv_f1": 1.0,
     "report": {
@@ -40,28 +40,28 @@
         "precision": 1.0,
         "recall": 1.0,
         "f1-score": 1.0,
-        "support": 147.0
+        "support": 97.0
       },
       "1": {
         "precision": 1.0,
         "recall": 1.0,
         "f1-score": 1.0,
-        "support": 1004.0
+        "support": 1063.0
       },
       "accuracy": 1.0,
       "macro avg": {
         "precision": 1.0,
         "recall": 1.0,
         "f1-score": 1.0,
-        "support": 1151.0
+        "support": 1160.0
       },
       "weighted avg": {
         "precision": 1.0,
         "recall": 1.0,
         "f1-score": 1.0,
-        "support": 1151.0
+        "support": 1160.0
       }
     },
-    "threshold": 0.1575
+    "threshold": 0.159
   }
 }
