@@ -41,7 +41,7 @@ def _reply(packet, *, bad_nonce=False, padding=b''):
     return struct.pack('<I', len(payload)) + payload
 
 
-def _mtproxy_server(sock, secret, *, bad_nonce=False, bad_digest=False):
+def _mtproxy_server(sock, secret, *, bad_nonce=False, bad_digest=False, padding=None):
     with sock.makefile('rb') as reader:
         if secret.domain:
             hello = _read_record(reader, 0x16, version=0x0301)
@@ -73,7 +73,7 @@ def _mtproxy_server(sock, secret, *, bad_nonce=False, bad_digest=False):
         else:
             size = int.from_bytes(decoder.decrypt(reader.read(4)), 'little')
             request = decoder.decrypt(reader.read(size))
-        response = encoder.encrypt(_reply(request, bad_nonce=bad_nonce, padding=b'12345' if secret.padded else b''))
+        response = encoder.encrypt(_reply(request, bad_nonce=bad_nonce, padding=padding if padding is not None else (b'12345' if secret.padded else b'')))
         if secret.domain:
             # The transport must assemble MTProto frames split across TLS records.
             response = _record(0x17, response[:2]) + _record(0x17, response[2:])
@@ -124,6 +124,41 @@ def test_mtproto_rejects_wrong_nonce_and_fake_tls_digest():
     tls = MTProxySecret(KEY, padded=True, domain='example.com')
     assert not _probe(lambda sock: _mtproxy_server(sock, plain, bad_nonce=True), secret=plain)
     assert not _probe(lambda sock: _mtproxy_server(sock, tls, bad_digest=True), secret=tls)
+
+
+def test_mtproto_accepts_large_padding_only_in_padded_mode():
+    padded = MTProxySecret(KEY, padded=True)
+    plain = MTProxySecret(KEY)
+    big = bytes(200)
+    assert _probe(lambda sock: _mtproxy_server(sock, padded, padding=big), secret=padded)
+    assert not _probe(lambda sock: _mtproxy_server(sock, plain, padding=big), secret=plain)
+
+
+def test_geoip_country_resolves_domain(monkeypatch):
+    class Reader:
+        def get(self, key):
+            return {'country': {'iso_code': 'RU'}} if key == '185.14.46.94' else None
+
+    monkeypatch.setattr(main, 'geoip_reader', Reader())
+    monkeypatch.setattr(main, 'GEOIP_MODE', 'maxminddb')
+    monkeypatch.setattr(main.socket, 'gethostbyname', lambda host: '185.14.46.94')
+    assert main._geo_country('n90a4f7.lumenpost.top') == 'RU'
+
+
+def test_region_prefers_geoip_country_over_sni(monkeypatch):
+    class Reader:
+        def get(self, key):
+            return {'country': {'iso_code': 'RU'}}
+
+    secret = 'ee' + KEY.hex() + b'm.lumenpost.top'.hex()
+    proxy = ('mtproto', 'n90a4f7.lumenpost.top', 443, secret)
+    monkeypatch.setattr(main, 'geoip_reader', Reader())
+    monkeypatch.setattr(main, 'GEOIP_MODE', 'maxminddb')
+    monkeypatch.setattr(main.socket, 'gethostbyname', lambda host: '185.14.46.94')
+    monkeypatch.setattr(main.socket, 'create_connection', lambda *a, **k: __import__('contextlib').nullcontext())
+    monkeypatch.setattr(main, 'check_telegram_proxy', lambda *a, **k: True)
+    result = main.check_proxy_tcp(proxy, 2)
+    assert result and result['region'] == 'ru'
 
 
 def test_socks5_requires_connect_to_telegram_and_supports_authentication():

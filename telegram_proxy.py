@@ -192,7 +192,7 @@ def _obfuscated_header(secret: MTProxySecret) -> tuple[bytes, AESModeCTR, AESMod
 def _valid_res_pq(packet: bytes, nonce: int, padded: bool) -> bool:
     auth_key_id, msg_id, length = struct.unpack_from('<QQI', packet)
     padding_size = len(packet) - 20 - length
-    if auth_key_id != 0 or not msg_id or length % 4 or not 0 <= padding_size <= (15 if padded else 0):
+    if auth_key_id != 0 or not msg_id or length % 4 or not 0 <= padding_size <= (255 if padded else 0):
         return False
 
     body = BinaryReader(packet[20:20 + length])

@@ -14,6 +14,7 @@
 
 import argparse
 import concurrent.futures
+import ipaddress
 import json
 import logging
 import os
@@ -224,7 +225,12 @@ def _geo_country(host: str) -> str | None:
     if geoip_reader is None:
         return None
     try:
-        info = geoip_reader.get(host)
+        try:
+            ipaddress.ip_address(host)
+            target = host
+        except ValueError:
+            target = socket.gethostbyname(host)
+        info = geoip_reader.get(target)
         if not info:
             return None
         if GEOIP_MODE == 'maxminddb':
@@ -345,10 +351,7 @@ def check_proxy_tcp(p: tuple[str, str, int, Any], timeout: float) -> dict[str, A
         if any(blocked in domain for blocked in BLOCKED):
             return None
         link = f'tg://proxy?server={host}&port={port}&secret={extra}'
-        if domain:
-            region = _detect_region(domain)
-        else:
-            region = _region_from_country(country)
+        region = _region_from_country(country) if country else _detect_region(domain)
         domain_str = domain
     elif typ == 'socks5':
         link = f'tg://socks?server={host}&port={port}'
