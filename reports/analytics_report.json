@@ -1,24 +1,24 @@
 {
-  "timestamp": "2026-12-29T09:10:31.092353+00:00",
+  "timestamp": "2026-12-29T14:33:21.563125+00:00",
   "metrics": {
-    "total": 1172,
-    "pings_count": 1172,
-    "median_ping": 0.107,
+    "total": 1189,
+    "pings_count": 1189,
+    "median_ping": 0.109,
     "mean_ping": 0.106,
-    "stdev_ping": 0.038,
-    "good_thr": 0.107,
-    "bad_thr": 0.269,
-    "good": 586,
-    "medium": 586,
+    "stdev_ping": 0.037,
+    "good_thr": 0.109,
+    "bad_thr": 0.273,
+    "good": 614,
+    "medium": 575,
     "bad": 0,
     "regions": {
-      "eu": 897,
-      "us": 169,
-      "ru": 77,
-      "asia": 29
+      "eu": 922,
+      "us": 170,
+      "asia": 29,
+      "ru": 68
     },
     "types": {
-      "mtproto": 1172
+      "mtproto": 1189
     }
   },
   "recommendations": {
@@ -26,13 +26,13 @@
     "recommended_max_ping": 1.5,
     "recommended_workers": 300,
     "current_avg_ping": 0.106,
-    "current_median_ping": 0.107,
-    "current_stdev_ping": 0.038,
-    "total_proxies": 1172,
-    "trend_median_ping": 0.001,
+    "current_median_ping": 0.109,
+    "current_stdev_ping": 0.037,
+    "total_proxies": 1189,
+    "trend_median_ping": 0.002,
     "trend_direction": "stable"
   },
-  "anomalies_count": 59,
+  "anomalies_count": 60,
   "model": {
     "cv_f1": 1.0,
     "report": {
@@ -40,28 +40,28 @@
         "precision": 1.0,
         "recall": 1.0,
         "f1-score": 1.0,
-        "support": 74.0
+        "support": 52.0
       },
       "1": {
         "precision": 1.0,
         "recall": 1.0,
         "f1-score": 1.0,
-        "support": 1098.0
+        "support": 1137.0
       },
       "accuracy": 1.0,
       "macro avg": {
         "precision": 1.0,
         "recall": 1.0,
         "f1-score": 1.0,
-        "support": 1172.0
+        "support": 1189.0
       },
       "weighted avg": {
         "precision": 1.0,
         "recall": 1.0,
         "f1-score": 1.0,
-        "support": 1172.0
+        "support": 1189.0
       }
     },
-    "threshold": 0.16125
+    "threshold": 0.1635
   }
 }
