@@ -191,15 +191,27 @@ def _region_from_country(iso_code: str | None) -> str:
         return 'asia'
     return 'eu'
 
+def _domain_matches(d: str, markers: list[str]) -> bool:
+    """Суффикс/метка с границей: 'yandex' ловит browser.yandex.com, но не notyandex.com."""
+    labels = set(d.split('.'))
+    for m in markers:
+        if m.startswith('.'):
+            if d.endswith(m) or d == m[1:]:
+                return True
+        elif m in labels or d == m or d.endswith('.' + m):
+            return True
+    return False
+
+
 def _detect_region(domain: str | None) -> str:
     if not domain:
         return 'eu'
-    d = domain.lower()
-    if any(m in d for m in RU_DOMAINS):
+    d = domain.lower().rstrip('.')
+    if _domain_matches(d, RU_DOMAINS):
         return 'ru'
-    if any(m in d for m in US_DOMAINS):
+    if _domain_matches(d, US_DOMAINS):
         return 'us'
-    if any(m in d for m in ASIA_DOMAINS):
+    if _domain_matches(d, ASIA_DOMAINS):
         return 'asia'
     return 'eu'
 

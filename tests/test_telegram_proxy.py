@@ -134,6 +134,15 @@ def test_mtproto_accepts_large_padding_only_in_padded_mode():
     assert not _probe(lambda sock: _mtproxy_server(sock, plain, padding=big), secret=plain)
 
 
+def test_detect_region_matches_domain_on_label_boundary():
+    assert main._detect_region('www.citilink.ru') == 'ru'
+    assert main._detect_region('browser.yandex.com') == 'ru'
+    assert main._detect_region('sorrelbay.xyz') == 'eu'
+    assert main._detect_region('notyandex.com') == 'eu'
+    assert main._detect_region('m.lumenpost.top') == 'eu'
+    assert main._detect_region('x.microsoft.com') == 'eu'
+
+
 def test_geoip_country_resolves_domain(monkeypatch):
     class Reader:
         def get(self, key):
