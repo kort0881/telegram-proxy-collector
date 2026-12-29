@@ -1,8 +1,8 @@
 {
-  "last_update": "2026-12-29T14:41:16.949653+00:00",
-  "unique_collected": 3395,
-  "checked": 3395,
-  "valid": 529,
+  "last_update": "2026-12-29T17:45:03.201902+00:00",
+  "unique_collected": 3512,
+  "checked": 3512,
+  "valid": 591,
   "manual_count": 12,
   "sources_ok": 36,
   "sources_failed": 0,
@@ -23,9 +23,9 @@
     },
     "https://raw.githubusercontent.com/kort0881/telegram-proxy-collector/main/proxy_us.txt": {
       "stage": "mtproto",
-      "mtproto": 40,
+      "mtproto": 33,
       "socks5": 0,
-      "total": 40,
+      "total": 33,
       "ok": true
     },
     "https://raw.githubusercontent.com/kort0881/telegram-proxy-collector/main/proxy_asia.txt": {
@@ -37,9 +37,9 @@
     },
     "https://raw.githubusercontent.com/kort0881/telegram-proxy-collector/main/proxy_all_mtproto.txt": {
       "stage": "mtproto",
-      "mtproto": 171,
+      "mtproto": 164,
       "socks5": 0,
-      "total": 171,
+      "total": 164,
       "ok": true
     },
     "https://raw.githubusercontent.com/kort0881/telegram-proxy-collector/main/proxy_all.txt": {
@@ -156,9 +156,9 @@
     },
     "https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/refs/heads/main/protocols/mtproto.txt": {
       "stage": "mtproto",
-      "mtproto": 665,
+      "mtproto": 771,
       "socks5": 0,
-      "total": 665,
+      "total": 771,
       "ok": true
     },
     "https://moonlunavpn.com/proxies.txt": {
@@ -199,8 +199,8 @@
     "https://raw.githubusercontent.com/kort0881/telegram-proxy-collector/main/socks5.txt": {
       "stage": "socks5",
       "mtproto": 0,
-      "socks5": 19,
-      "total": 19,
+      "socks5": 12,
+      "total": 12,
       "ok": true
     },
     "https://raw.githubusercontent.com/hookzof/socks5_list/master/proxy.txt": {
@@ -255,8 +255,8 @@
     "https://raw.githubusercontent.com/ProxyScrape/free-proxy-list/refs/heads/main/proxies/all/data.txt": {
       "stage": "socks5",
       "mtproto": 0,
-      "socks5": 411,
-      "total": 411,
+      "socks5": 447,
+      "total": 447,
       "ok": true
     }
   }
